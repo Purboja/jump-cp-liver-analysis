@@ -1,0 +1,570 @@
+LTKBID,CompoundName,SeverityClass,LabelSection,vDILI-Concern,Comment,DILI_label,name_lower,InChIKey,InChIKey_connectivity,Metadata_JCP2022,Metadata_InChIKey
+LT01402,Abatacept,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,abatacept,,,JCP2022_999999,
+LT01330,Abciximab,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,abciximab,,,JCP2022_999999,
+LT03619,Abemaciclib,3,Warnings & precautions,vless-dili-concern,New,Less-DILI-Concern,abemaciclib,UZWDCWONPYILKI-UHFFFAOYSA-N,UZWDCWONPYILKI,JCP2022_092591,UZWDCWONPYILKI-UHFFFAOYSA-N
+LT02339,Abiraterone acetate,8,Warnings & precautions,vmost-dili-concern,New,Most-DILI-Concern,abiraterone acetate,UVIQSJCZCSLXRZ-UBUQANBQSA-N,UVIQSJCZCSLXRZ,JCP2022_091819,UVIQSJCZCSLXRZ-UHFFFAOYSA-N
+LT03614,Acalabrutinib,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,acalabrutinib,WDENQIQQYWYTPO-IBGZPJMESA-N,WDENQIQQYWYTPO,JCP2022_097998,WDENQIQQYWYTPO-UHFFFAOYSA-N
+LT01853,Aceclofenac,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,aceclofenac,MNIPYSSQXLZQLJ-UHFFFAOYSA-N,MNIPYSSQXLZQLJ,JCP2022_055262,MNIPYSSQXLZQLJ-UHFFFAOYSA-N
+LT00498,Acetazolamide,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,acetazolamide,BZKPWHYZMXOIDC-UHFFFAOYSA-N,BZKPWHYZMXOIDC,JCP2022_009677,BZKPWHYZMXOIDC-UHFFFAOYSA-N
+LT00913,Acetohydroxamic acid,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,acetohydroxamic acid,RRUDCFGSUDOHDG-UHFFFAOYSA-N,RRUDCFGSUDOHDG,JCP2022_080325,RRUDCFGSUDOHDG-UHFFFAOYSA-N
+LT01041,Acetylcysteine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,acetylcysteine,PWKSKIMOESPYIA-BYPYZUCNSA-N,PWKSKIMOESPYIA,JCP2022_071429,PWKSKIMOESPYIA-UHFFFAOYSA-N
+LT01042,Acitretin,5,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,acitretin,IHUNBGSDBOWDMA-AQFIFDHZSA-N,IHUNBGSDBOWDMA,JCP2022_035144,IHUNBGSDBOWDMA-UHFFFAOYSA-N
+LT00041,Acyclovir,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,acyclovir,MKUXAQIIEYXACX-UHFFFAOYSA-N,MKUXAQIIEYXACX,JCP2022_054789,MKUXAQIIEYXACX-UHFFFAOYSA-N
+LT01387,Adalimumab,7,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,adalimumab,,,JCP2022_999999,
+LT01155,Adefovir dipivoxil,2,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,adefovir dipivoxil,WOZSCQDILHKSGG-UHFFFAOYSA-N,WOZSCQDILHKSGG,JCP2022_100221,WOZSCQDILHKSGG-UHFFFAOYSA-N
+LT01047,Adenosine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,adenosine,OIRDTQYFTABQOQ-KQYNXXCUSA-N,OIRDTQYFTABQOQ,JCP2022_064052,OIRDTQYFTABQOQ-UHFFFAOYSA-N
+LT02385,Agalsidase beta,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,agalsidase beta,,,JCP2022_999999,
+LT00499,Albendazole,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,albendazole,HXHWSAZORRCQMX-UHFFFAOYSA-N,HXHWSAZORRCQMX,JCP2022_033221,HXHWSAZORRCQMX-UHFFFAOYSA-N
+LT01051,Albuterol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,albuterol,NDAUXUAQIAJITI-UHFFFAOYSA-N,NDAUXUAQIAJITI,JCP2022_058189,NDAUXUAQIAJITI-UHFFFAOYSA-N
+LT01319,Aldesleukin,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,aldesleukin,,,JCP2022_999999,
+LT01364,Alemtuzumab,0,No match,vless-dili-concern,Revised,Less-DILI-Concern,alemtuzumab,,,JCP2022_999999,
+LT01404,Alglucosidase alfa,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,alglucosidase alfa,,,JCP2022_999999,
+LT00043,Allopurinol,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,allopurinol,OFCNXPDARWKPPY-UHFFFAOYSA-N,OFCNXPDARWKPPY,JCP2022_063400,OFCNXPDARWKPPY-UHFFFAOYSA-N
+LT03621,Alpelisib,3,Adverse reactions,vless-dili-concern,New,Less-DILI-Concern,alpelisib,STUWGJZDJHPWGZ-LBPRGKRZSA-N,STUWGJZDJHPWGZ,JCP2022_085597,STUWGJZDJHPWGZ-UHFFFAOYSA-N
+LT01315,Alteplase,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,alteplase,,,JCP2022_999999,
+LT00502,Altretamine,2,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,altretamine,UUVWYPNAQBNQJQ-UHFFFAOYSA-N,UUVWYPNAQBNQJQ,JCP2022_091723,UUVWYPNAQBNQJQ-UHFFFAOYSA-N
+LT01215,Alvimopan,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,alvimopan,UPNUIXSCZBYVBB-JVFUWBCBSA-N,UPNUIXSCZBYVBB,JCP2022_090709,UPNUIXSCZBYVBB-UHFFFAOYSA-N
+LT00618,Ambrisentan,7,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,ambrisentan,OUJTZYPIHDYQMC-LJQANCHMSA-N,OUJTZYPIHDYQMC,JCP2022_066189,OUJTZYPIHDYQMC-UHFFFAOYSA-N
+LT03376,Amifampridine,0,No match,vno-dili-concern,New,No-DILI-Concern,amifampridine,OYTKINVCDFNREN-UHFFFAOYSA-N,OYTKINVCDFNREN,JCP2022_066994,OYTKINVCDFNREN-UHFFFAOYSA-N
+LT01071,Aminocaproic acid,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,aminocaproic acid,SLXKOJJOQWFEFD-UHFFFAOYSA-N,SLXKOJJOQWFEFD,JCP2022_084091,SLXKOJJOQWFEFD-UHFFFAOYSA-N
+LT00505,Aminosalicylic acid ,5,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,aminosalicylic acid,,,JCP2022_999999,
+LT01793,Amisulpride,3,Adverse reactions,vless-dili-concern,New,Less-DILI-Concern,amisulpride,NTJOBXMMWNYJFB-UHFFFAOYSA-N,NTJOBXMMWNYJFB,JCP2022_061257,NTJOBXMMWNYJFB-UHFFFAOYSA-N
+LT00256,Amoxapine,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,amoxapine,QWGDMFLQWFTERH-UHFFFAOYSA-N,QWGDMFLQWFTERH,JCP2022_076279,QWGDMFLQWFTERH-UHFFFAOYSA-N
+LT00507,Amoxicillin,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,amoxicillin,LSQZJLSUYDQPKJ-NJBDSQKTSA-N,LSQZJLSUYDQPKJ,JCP2022_051497,LSQZJLSUYDQPKJ-UHFFFAOYSA-N
+LT00048,Amphotericin B,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,amphotericin b,APKFDSVGJQXUKY-INPOYWNPSA-N,APKFDSVGJQXUKY,JCP2022_002931,APKFDSVGJQXUKY-UHFFFAOYSA-N
+LT01055,Amprenavir,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,amprenavir,YMARZQAQMVYCKC-OEMFJLHTSA-N,YMARZQAQMVYCKC,JCP2022_109316,YMARZQAQMVYCKC-UHFFFAOYSA-N
+LT01373,Anakinra,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,anakinra,,,JCP2022_999999,
+LT00263,Anastrozole,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,anastrozole,YBBLVLTVTVSKRW-UHFFFAOYSA-N,YBBLVLTVTVSKRW,JCP2022_107331,YBBLVLTVTVSKRW-UHFFFAOYSA-N
+LT01203,Anidulafungin,7,Warnings & precautions,vmost-dili-concern,Revised,Most-DILI-Concern,anidulafungin,JHVAMHSQVVQIOT-MFAJLEFUSA-N,JHVAMHSQVVQIOT,JCP2022_039875,JHVAMHSQVVQIOT-UHFFFAOYSA-N
+LT01442,Antithymocyte globulin,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,antithymocyte globulin,,,JCP2022_999999,
+LT03622,Apalutamide,0,No match,vno-dili-concern,New,No-DILI-Concern,apalutamide,HJBWBFZLDZWPHF-UHFFFAOYSA-N,HJBWBFZLDZWPHF,JCP2022_030532,HJBWBFZLDZWPHF-UHFFFAOYSA-N
+LT02418,Apixaban,4,Adverse reactions,vless-dili-concern,New,Less-DILI-Concern,apixaban,QNZCBYKSOIHPEH-UHFFFAOYSA-N,QNZCBYKSOIHPEH,JCP2022_074764,QNZCBYKSOIHPEH-UHFFFAOYSA-N
+LT03623,Apremilast,0,No match,vno-dili-concern,New,No-DILI-Concern,apremilast,IMOZEMNVLZVGJZ-QGZVFWFLSA-N,IMOZEMNVLZVGJZ,JCP2022_036008,IMOZEMNVLZVGJZ-UHFFFAOYSA-N
+LT01195,Aprepitant,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,aprepitant,ATALOFNDEOCMKK-OITMNORJSA-N,ATALOFNDEOCMKK,JCP2022_003662,ATALOFNDEOCMKK-UHFFFAOYSA-N
+LT00962,Aprotinin,7,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,aprotinin,ZPNFWUPYTFPOJU-LPYSRVMUSA-N,ZPNFWUPYTFPOJU,JCP2022_114843,ZPNFWUPYTFPOJU-UHFFFAOYSA-N
+LT01030,Argatroban,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,argatroban,KXNPVXPOPUZYGB-IOVMHBDKSA-N,KXNPVXPOPUZYGB,JCP2022_047636,KXNPVXPOPUZYGB-UHFFFAOYSA-N
+LT01143,Aripiprazole,5,Adverse reactions,vless-dili-concern,Revised,Less-DILI-Concern,aripiprazole,CEUORZQYGODEFX-UHFFFAOYSA-N,CEUORZQYGODEFX,JCP2022_010654,CEUORZQYGODEFX-UHFFFAOYSA-N
+LT01865,Artesunate,5,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,artesunate,FIHJKUPKCHIPAT-AHIGJZGOSA-N,FIHJKUPKCHIPAT,JCP2022_020823,FIHJKUPKCHIPAT-UHFFFAOYSA-N
+LT01303,Asparaginase,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,asparaginase,,,JCP2022_999999,
+LT00053,Aspirin,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,aspirin,BSYNRYMUTXBXSQ-UHFFFAOYSA-N,BSYNRYMUTXBXSQ,JCP2022_008461,BSYNRYMUTXBXSQ-UHFFFAOYSA-N
+LT00277,Atenolol,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,atenolol,METKIMKYRPQLGS-UHFFFAOYSA-N,METKIMKYRPQLGS,JCP2022_053668,METKIMKYRPQLGS-UHFFFAOYSA-N
+LT00917,Atracurium,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,atracurium,YXSLJKQTIDHPOT-UHFFFAOYSA-N,YXSLJKQTIDHPOT,JCP2022_111557,YXSLJKQTIDHPOT-UHFFFAOYSA-N
+LT00511,Atropine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,atropine,RKUNBYITZUJHSG-PJPHBNEVSA-N,RKUNBYITZUJHSG,JCP2022_079015,RKUNBYITZUJHSG-UHFFFAOYSA-N
+LT02440,Avanafil,0,No match,vno-dili-concern,New,No-DILI-Concern,avanafil,WEAJZXNPAWBCOA-INIZCTEOSA-N,WEAJZXNPAWBCOA,JCP2022_098133,WEAJZXNPAWBCOA-UHFFFAOYSA-N
+LT03628,Avapritinib,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,avapritinib,DWYRIWUZIJHQKQ-SANMLTNESA-N,DWYRIWUZIJHQKQ,JCP2022_018725,DWYRIWUZIJHQKQ-UHFFFAOYSA-N
+LT02399,Axitinib,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,axitinib,RITAVMQDGBJQJZ-FMIVXFBMSA-N,RITAVMQDGBJQJZ,JCP2022_078641,RITAVMQDGBJQJZ-UHFFFAOYSA-N
+LT01028,Azacitidine,8,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,azacitidine,NMUSYJAQQFHJEW-KVTDHHQDSA-N,NMUSYJAQQFHJEW,JCP2022_060040,NMUSYJAQQFHJEW-UHFFFAOYSA-N
+LT00006,Azathioprine,5,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,azathioprine,LMEKQMALGUDUQG-UHFFFAOYSA-N,LMEKQMALGUDUQG,JCP2022_050338,LMEKQMALGUDUQG-UHFFFAOYSA-N
+LT00265,Azithromycin,7,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,azithromycin,MQTOSJVFKKJCRP-BICOPXKESA-N,MQTOSJVFKKJCRP,JCP2022_055923,MQTOSJVFKKJCRP-UHFFFAOYSA-N
+LT01113,Baclofen,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,baclofen,KPYSYYIEGFHWSV-UHFFFAOYSA-N,KPYSYYIEGFHWSV,JCP2022_046239,KPYSYYIEGFHWSV-UHFFFAOYSA-N
+LT03631,Baloxavir marboxil,0,No match,vno-dili-concern,New,No-DILI-Concern,baloxavir marboxil,RZVPBGBYGMDSBG-GGAORHGYSA-N,RZVPBGBYGMDSBG,JCP2022_081790,RZVPBGBYGMDSBG-UHFFFAOYSA-N
+LT03632,Baricitinib,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,baricitinib,XUZMWHLSFXCVMG-UHFFFAOYSA-N,XUZMWHLSFXCVMG,JCP2022_106218,XUZMWHLSFXCVMG-UHFFFAOYSA-N
+LT01346,Basiliximab,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,basiliximab,,,JCP2022_999999,
+LT03612,Belinostat,8,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,belinostat,NCNRHFGMJRPRSK-MDZDMXLPSA-N,NCNRHFGMJRPRSK,JCP2022_058116,NCNRHFGMJRPRSK-UHFFFAOYSA-N
+LT03635,Bempedoic acid,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,bempedoic acid,HYHMLYSLQUKXKP-UHFFFAOYSA-N,HYHMLYSLQUKXKP,JCP2022_033420,HYHMLYSLQUKXKP-UHFFFAOYSA-N
+LT01117,Bendazac,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,bendazac,BYFMCKSPFYVMOU-UHFFFAOYSA-N,BYFMCKSPFYVMOU,JCP2022_009448,BYFMCKSPFYVMOU-UHFFFAOYSA-N
+LT00825,Bendroflumethiazide,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,bendroflumethiazide,HDWIHXWEUNVBIY-UHFFFAOYSA-N,HDWIHXWEUNVBIY,JCP2022_029579,HDWIHXWEUNVBIY-UHFFFAOYSA-N
+LT00278,Benzbromarone,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,benzbromarone,WHQCHUCQKNIQEC-UHFFFAOYSA-N,WHQCHUCQKNIQEC,JCP2022_098822,WHQCHUCQKNIQEC-UHFFFAOYSA-N
+LT02756,Benznidazole,2,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,benznidazole,CULUWZNBISUWAS-UHFFFAOYSA-N,CULUWZNBISUWAS,JCP2022_013491,CULUWZNBISUWAS-UHFFFAOYSA-N
+LT00800,Benzonatate,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,benzonatate,MAFMQEKGGFWBAB-UHFFFAOYSA-N,MAFMQEKGGFWBAB,JCP2022_052832,MAFMQEKGGFWBAB-UHFFFAOYSA-N
+LT01276,Benzylpenicilloyl polylysine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,benzylpenicilloyl polylysine,,,JCP2022_999999,
+LT02189,Betaine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,betaine,KWIUHFFTVRNATP-UHFFFAOYSA-N,KWIUHFFTVRNATP,JCP2022_047427,KWIUHFFTVRNATP-UHFFFAOYSA-N
+LT02189,Betaine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,betaine,KWIUHFFTVRNATP-UHFFFAOYSA-N,KWIUHFFTVRNATP,JCP2022_047428,KWIUHFFTVRNATP-UHFFFAOYSA-O
+LT03798,Betrixaban,0,No match,vno-dili-concern,New,No-DILI-Concern,betrixaban,XHOLNRLADUSQLD-UHFFFAOYSA-N,XHOLNRLADUSQLD,JCP2022_103722,XHOLNRLADUSQLD-UHFFFAOYSA-N
+LT01390,Bevacizumab,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,bevacizumab,,,JCP2022_999999,
+LT01064,Bexarotene,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,bexarotene,NAVMQTYZDKMPEU-UHFFFAOYSA-N,NAVMQTYZDKMPEU,JCP2022_057808,NAVMQTYZDKMPEU-UHFFFAOYSA-N
+LT00056,Bicalutamide,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,bicalutamide,LKJPYSCBVHEWIU-UHFFFAOYSA-N,LKJPYSCBVHEWIU,JCP2022_049996,LKJPYSCBVHEWIU-UHFFFAOYSA-N
+LT03637,Binimetinib,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,binimetinib,ACWZRVQXLIRSDF-UHFFFAOYSA-N,ACWZRVQXLIRSDF,JCP2022_000568,ACWZRVQXLIRSDF-UHFFFAOYSA-N
+LT02190,Bisacodyl,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,bisacodyl,KHOITXIGCFIULA-UHFFFAOYSA-N,KHOITXIGCFIULA,JCP2022_044671,KHOITXIGCFIULA-UHFFFAOYSA-N
+LT01027,Bivalirudin,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,bivalirudin,OIRCOABEOLEUMC-GEJPAHFPSA-N,OIRCOABEOLEUMC,JCP2022_064051,OIRCOABEOLEUMC-UHFFFAOYSA-N
+LT01140,Bosentan,7,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,bosentan,GJPICJJJRGTNOD-UHFFFAOYSA-N,GJPICJJJRGTNOD,JCP2022_025924,GJPICJJJRGTNOD-UHFFFAOYSA-N
+LT01305,Botulinum toxin type a,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,botulinum toxin type a,,,JCP2022_999999,
+LT01356,Botulinum toxin type b,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,botulinum toxin type b,,,JCP2022_999999,
+LT03639,Brexanolone,0,No match,vno-dili-concern,New,No-DILI-Concern,brexanolone,AURFZBICLPNKBZ-SYBPFIFISA-N,AURFZBICLPNKBZ,JCP2022_003991,AURFZBICLPNKBZ-UHFFFAOYSA-N
+LT03640,Brexpiprazole,0,No match,vno-dili-concern,New,No-DILI-Concern,brexpiprazole,ZKIAIYBUSXZPLP-UHFFFAOYSA-N,ZKIAIYBUSXZPLP,JCP2022_113874,ZKIAIYBUSXZPLP-UHFFFAOYSA-N
+LT03641,Brigatinib,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,brigatinib,AILRADAXUVEEIR-UHFFFAOYSA-N,AILRADAXUVEEIR,JCP2022_001608,AILRADAXUVEEIR-UHFFFAOYSA-N
+LT01145,Bumetanide,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,bumetanide,MAEIEVLCKWDQJH-UHFFFAOYSA-N,MAEIEVLCKWDQJH,JCP2022_052824,MAEIEVLCKWDQJH-UHFFFAOYSA-N
+LT00280,Busulfan,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,busulfan,COVZYZSDYWQREU-UHFFFAOYSA-N,COVZYZSDYWQREU,JCP2022_012543,COVZYZSDYWQREU-UHFFFAOYSA-N
+LT01152,Cabergoline,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,cabergoline,KORNTPPJEAJQIU-KJXAQDMKSA-N,KORNTPPJEAJQIU,JCP2022_045988,KORNTPPJEAJQIU-UHFFFAOYSA-N
+LT00878,Calcitonin salmon,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,calcitonin salmon,BBBFJLBPOGFECG-VJVYQDLKSA-N,BBBFJLBPOGFECG,JCP2022_005140,BBBFJLBPOGFECG-UHFFFAOYSA-N
+LT00899,Calcitriol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,calcitriol,GMRQFYUYWCNGIN-NKMMMXOESA-N,GMRQFYUYWCNGIN,JCP2022_026476,GMRQFYUYWCNGIN-UHFFFAOYSA-N
+LT02899,Canagliflozin,0,No match,vless-dili-concern,New,Less-DILI-Concern,canagliflozin,XTNGUQKDFGDXSJ-ZXGKGEBGSA-N,XTNGUQKDFGDXSJ,JCP2022_105930,XTNGUQKDFGDXSJ-UHFFFAOYSA-N
+LT02432,Canakinumab,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,canakinumab,,,JCP2022_999999,
+LT01022,Candesartan cilexetil,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,candesartan cilexetil,GHOSNRCGJFBJIB-UHFFFAOYSA-N,GHOSNRCGJFBJIB,JCP2022_025508,GHOSNRCGJFBJIB-UHFFFAOYSA-N
+LT02018,Capecitabine,2,Warnings & precautions,vless-dili-concern,Revised,Less-DILI-Concern,capecitabine,GAGWJHPBXLXJQN-UORFTKCHSA-N,GAGWJHPBXLXJQN,JCP2022_024147,GAGWJHPBXLXJQN-UHFFFAOYSA-N
+LT00059,Captopril,7,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,captopril,FAKRSMQSSFJEIM-RQJHMYQMSA-N,FAKRSMQSSFJEIM,JCP2022_019376,FAKRSMQSSFJEIM-UHFFFAOYSA-N
+LT00060,Carbamazepine,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,carbamazepine,FFGPTBGBLSHEPO-UHFFFAOYSA-N,FFGPTBGBLSHEPO,JCP2022_020269,FFGPTBGBLSHEPO-UHFFFAOYSA-N
+LT01160,Carbidopa,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,carbidopa,TZFNLOMSOLWIDK-JTQLQIEISA-N,TZFNLOMSOLWIDK,JCP2022_087705,TZFNLOMSOLWIDK-UHFFFAOYSA-N
+LT02395,Carfilzomib,8,Warnings & precautions,vmost-dili-concern,New,Most-DILI-Concern,carfilzomib,BLMPQMFVWMYDKT-NZTKNTHTSA-N,BLMPQMFVWMYDKT,JCP2022_007113,BLMPQMFVWMYDKT-UHFFFAOYSA-N
+LT00675,Carglumic acid,0,No match,vno-dili-concern,New,No-DILI-Concern,carglumic acid,LCQLHJZYVOQKHU-VKHMYHEASA-N,LCQLHJZYVOQKHU,JCP2022_048585,LCQLHJZYVOQKHU-UHFFFAOYSA-N
+LT00207,Carvedilol,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,carvedilol,OGHNVEJMJSYVRP-UHFFFAOYSA-N,OGHNVEJMJSYVRP,JCP2022_063613,OGHNVEJMJSYVRP-UHFFFAOYSA-N
+LT03648,Casimersen,0,No match,vno-dili-concern,New,No-DILI-Concern,casimersen,,,JCP2022_999999,
+LT01166,Cefaclor,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,cefaclor,QYIYFLOTGYLRGG-GPCCPHFNSA-N,QYIYFLOTGYLRGG,JCP2022_076685,QYIYFLOTGYLRGG-UHFFFAOYSA-N
+LT01289,Cefdinir,7,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,cefdinir,RTXOFQZKPXMALH-GHXIOONMSA-N,RTXOFQZKPXMALH,JCP2022_080717,RTXOFQZKPXMALH-UHFFFAOYSA-N
+LT01087,Cefditoren pivoxil,2,Adverse reactions,vless-dili-concern,Revised,Less-DILI-Concern,cefditoren pivoxil,AFZFFLVORLEPPO-UVYJNCLZSA-N,AFZFFLVORLEPPO,JCP2022_001161,AFZFFLVORLEPPO-UHFFFAOYSA-N
+LT01182,Cefprozil,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,cefprozil,WDLWHQDACQUCJR-PBFPGSCMSA-N,WDLWHQDACQUCJR,JCP2022_098044,WDLWHQDACQUCJR-UHFFFAOYSA-N
+LT00062,Ceftazidime,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,ceftazidime,ORFOPKXBNMVMKC-DWVKKRMSSA-N,ORFOPKXBNMVMKC,JCP2022_065619,ORFOPKXBNMVMKC-UHFFFAOYSA-N
+LT00252,Celecoxib,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,celecoxib,RZEKVGVHFLEQIL-UHFFFAOYSA-N,RZEKVGVHFLEQIL,JCP2022_081684,RZEKVGVHFLEQIL-UHFFFAOYSA-N
+LT01189,Cephalexin,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,cephalexin,ZAIPMKNFIOOWCQ-UEKVPHQBSA-N,ZAIPMKNFIOOWCQ,JCP2022_112051,ZAIPMKNFIOOWCQ-UHFFFAOYSA-N
+LT03596,Ceritinib,4,Warnings & precautions,vmost-dili-concern,New,Most-DILI-Concern,ceritinib,VERWOWGGCGHDQE-UHFFFAOYSA-N,VERWOWGGCGHDQE,JCP2022_093480,VERWOWGGCGHDQE-UHFFFAOYSA-N
+LT01412,Certolizumab pegol,4,Adverse reactions,vless-dili-concern,Revised,Less-DILI-Concern,certolizumab pegol,,,JCP2022_999999,
+LT01389,Cetuximab,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,cetuximab,,,JCP2022_999999,
+LT00065,Chenodiol,8,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,chenodiol,RUDATBOHQWOJDD-BSWAIDMHSA-N,RUDATBOHQWOJDD,JCP2022_080754,RUDATBOHQWOJDD-UHFFFAOYSA-N
+LT00286,Chlorambucil,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,chlorambucil,JCKYGMPEJWAADB-UHFFFAOYSA-N,JCKYGMPEJWAADB,JCP2022_038869,JCKYGMPEJWAADB-UHFFFAOYSA-N
+LT01196,Chloramphenicol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,chloramphenicol,WIIZWVCIJKGZOK-RKDXNWHRSA-N,WIIZWVCIJKGZOK,JCP2022_098957,WIIZWVCIJKGZOK-UHFFFAOYSA-N
+LT01201,Chlormezanone,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,chlormezanone,WEQAYVWKMWHEJO-UHFFFAOYSA-N,WEQAYVWKMWHEJO,JCP2022_098250,WEQAYVWKMWHEJO-UHFFFAOYSA-N
+LT01208,Chlorothiazide,2,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,chlorothiazide,JBMKAUGHUNFTOL-UHFFFAOYSA-N,JBMKAUGHUNFTOL,JCP2022_038708,JBMKAUGHUNFTOL-UHFFFAOYSA-N
+LT00379,Chlorpropamide,2,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,chlorpropamide,RKWGIWYCVPQPMF-UHFFFAOYSA-N,RKWGIWYCVPQPMF,JCP2022_079028,RKWGIWYCVPQPMF-UHFFFAOYSA-N
+LT01213,Chlorthalidone,2,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,chlorthalidone,JIVPVXMEBJLZRO-UHFFFAOYSA-N,JIVPVXMEBJLZRO,JCP2022_040057,JIVPVXMEBJLZRO-UHFFFAOYSA-N
+LT00067,Chlorzoxazone,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,chlorzoxazone,TZFWDZFKRBELIQ-UHFFFAOYSA-N,TZFWDZFKRBELIQ,JCP2022_087709,TZFWDZFKRBELIQ-UHFFFAOYSA-N
+LT00328,Cholestyramine,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,cholestyramine,,,JCP2022_999999,
+LT00529,Cholic acid,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,cholic acid,BHQCQFFYRZLCQQ-OELDTZBJSA-N,BHQCQFFYRZLCQQ,JCP2022_006424,BHQCQFFYRZLCQQ-UHFFFAOYSA-N
+LT03899,Choline c-11,0,No match,vno-dili-concern,New,No-DILI-Concern,choline c-11,OEYIOHPDSNJKLS-BJUDXGSMSA-N,OEYIOHPDSNJKLS,JCP2022_063370,OEYIOHPDSNJKLS-UHFFFAOYSA-N
+LT01082,Choriogonadotropin alfa,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,choriogonadotropin alfa,,,JCP2022_999999,
+LT01025,Cilostazol,5,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,cilostazol,RRGUKTPIGVIEKM-UHFFFAOYSA-N,RRGUKTPIGVIEKM,JCP2022_080224,RRGUKTPIGVIEKM-UHFFFAOYSA-N
+LT01218,Cimetidine,2,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,cimetidine,AQIXAKUUQRKLND-UHFFFAOYSA-N,AQIXAKUUQRKLND,JCP2022_003124,AQIXAKUUQRKLND-UHFFFAOYSA-N
+LT01219,Cinchophen,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,cinchophen,YTRMTPPVNRALON-UHFFFAOYSA-N,YTRMTPPVNRALON,JCP2022_110781,YTRMTPPVNRALON-UHFFFAOYSA-N
+LT01224,Cladribine,3,Warnings & precautions,vless-dili-concern,Revised,Less-DILI-Concern,cladribine,PTOAARAWEBMLNO-KVQBGUIXSA-N,PTOAARAWEBMLNO,JCP2022_070859,PTOAARAWEBMLNO-UHFFFAOYSA-N
+LT00187,Clarithromycin,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,clarithromycin,AGOYDEPGAOXOCK-KCBOHYOISA-N,AGOYDEPGAOXOCK,JCP2022_001279,AGOYDEPGAOXOCK-UHFFFAOYSA-N
+LT01206,Clofarabine,8,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,clofarabine,WDDPHFBMKLOVOX-AYQXTPAHSA-N,WDDPHFBMKLOVOX,JCP2022_097990,WDDPHFBMKLOVOX-UHFFFAOYSA-N
+LT00011,Clofibrate,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,clofibrate,KNHUKKLJHYUCFP-UHFFFAOYSA-N,KNHUKKLJHYUCFP,JCP2022_045731,KNHUKKLJHYUCFP-UHFFFAOYSA-N
+LT00248,Clotrimazole,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,clotrimazole,VNFPBHJOKIVQEB-UHFFFAOYSA-N,VNFPBHJOKIVQEB,JCP2022_095059,VNFPBHJOKIVQEB-UHFFFAOYSA-N
+LT03578,Cobicistat,5,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,cobicistat,ZCIGNRJZKPOIKD-CQXVEOKZSA-N,ZCIGNRJZKPOIKD,JCP2022_112440,ZCIGNRJZKPOIKD-UHFFFAOYSA-N
+LT00076,Colchicine,6,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,colchicine,IAKHMKGGTNLKSZ-INIZCTEOSA-N,IAKHMKGGTNLKSZ,JCP2022_033814,IAKHMKGGTNLKSZ-UHFFFAOYSA-N
+LT01080,Colesevelam hydrochloride,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,colesevelam hydrochloride,,,JCP2022_999999,
+LT02436,Crizotinib,8,Warnings & precautions,vmost-dili-concern,New,Most-DILI-Concern,crizotinib,KTEIFNKAUNYNJU-GFCCVEGCSA-N,KTEIFNKAUNYNJU,JCP2022_046839,KTEIFNKAUNYNJU-UHFFFAOYSA-N
+LT02430,Crofelemer,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,crofelemer,,,JCP2022_999999,
+LT02004,Cromoglicate,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,cromoglicate,IMZMKUWMOSJXDT-UHFFFAOYSA-N,IMZMKUWMOSJXDT,JCP2022_036101,IMZMKUWMOSJXDT-UHFFFAOYSA-N
+LT01250,Cyclofenil,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,cyclofenil,GVOUFPWUYJWQSK-UHFFFAOYSA-N,GVOUFPWUYJWQSK,JCP2022_028068,GVOUFPWUYJWQSK-UHFFFAOYSA-N
+LT00013,Cyclophosphamide,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,cyclophosphamide,CMSMOCZEIVJLDB-UHFFFAOYSA-N,CMSMOCZEIVJLDB,JCP2022_012146,CMSMOCZEIVJLDB-UHFFFAOYSA-N
+LT01253,Cycloserine,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,cycloserine,DYDCUQKUCUHJBH-UWTATZPHSA-N,DYDCUQKUCUHJBH,JCP2022_018934,DYDCUQKUCUHJBH-UHFFFAOYSA-N
+LT00380,Cyclosporine,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,cyclosporine,PMATZTZNYRCHOR-CGLBZJNRSA-N,PMATZTZNYRCHOR,JCP2022_069491,PMATZTZNYRCHOR-UHFFFAOYSA-N
+LT00209,Cytarabine,3,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,cytarabine,UHDGCWIWMRVCDJ-CCXZUQQUSA-N,UHDGCWIWMRVCDJ,JCP2022_089207,UHDGCWIWMRVCDJ-UHFFFAOYSA-N
+LT00288,Dacarbazine,6,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,dacarbazine,FDKXTQMXEQVLRF-ZHACJKMWSA-N,FDKXTQMXEQVLRF,JCP2022_019933,FDKXTQMXEQVLRF-UHFFFAOYSA-N
+LT03652,Dacomitinib,4,Adverse reactions,vless-dili-concern,New,Less-DILI-Concern,dacomitinib,LVXJQMNHJWSHET-AATRIKPKSA-N,LVXJQMNHJWSHET,JCP2022_052047,LVXJQMNHJWSHET-UHFFFAOYSA-N
+LT03562,Dalbavancin hydrochloride,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,dalbavancin hydrochloride,,,JCP2022_999999,
+LT03653,Dalfampridine,0,No match,vno-dili-concern,New,No-DILI-Concern,dalfampridine,NUKYPUAOHBNCPY-UHFFFAOYSA-N,NUKYPUAOHBNCPY,JCP2022_061437,NUKYPUAOHBNCPY-UHFFFAOYSA-N
+LT00961,Dalteparin sodium,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,dalteparin sodium,,,JCP2022_999999,
+LT00539,Danazol,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,danazol,,,JCP2022_999999,
+LT00080,Dantrolene sodium,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,dantrolene sodium,,,JCP2022_999999,
+LT02891,Dapagliflozin,0,No match,vno-dili-concern,New,No-DILI-Concern,dapagliflozin,,,JCP2022_999999,
+LT00289,Dapsone,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,dapsone,,,JCP2022_999999,
+LT01200,Daptomycin,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,daptomycin,,,JCP2022_999999,
+LT01374,Darbepoetin alfa,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,darbepoetin alfa,,,JCP2022_999999,
+LT01188,Darifenacin hydrobromide,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,darifenacin hydrobromide,,,JCP2022_999999,
+LT03654,Darolutamide,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,darolutamide,,,JCP2022_999999,
+LT01243,Darunavir,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,darunavir,,,JCP2022_999999,
+LT01248,Dasatinib,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,dasatinib,,,JCP2022_999999,
+LT03655,Dasiglucagon hydrochloride,0,No match,vno-dili-concern,New,No-DILI-Concern,dasiglucagon hydrochloride,,,JCP2022_999999,
+LT00540,Daunorubicin hydrochloride,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,daunorubicin hydrochloride,,,JCP2022_999999,
+LT00385,Decitabine,4,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,decitabine,,,JCP2022_999999,
+LT00563,Deferasirox,7,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,deferasirox,,,JCP2022_999999,
+LT00541,Deferiprone,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,deferiprone,,,JCP2022_999999,
+LT00386,Deferoxamine mesylate,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,deferoxamine mesylate,,,JCP2022_999999,
+LT01774,Defibrotide sodium,0,No match,vno-dili-concern,New,No-DILI-Concern,defibrotide sodium,,,JCP2022_999999,
+LT01347,Denileukin diftitox,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,denileukin diftitox,,,JCP2022_999999,
+LT03657,Deoxycholic acid,0,No match,vno-dili-concern,New,No-DILI-Concern,deoxycholic acid,KXGVEGMKQFWNSR-LLQZFEROSA-N,KXGVEGMKQFWNSR,JCP2022_047576,KXGVEGMKQFWNSR-UHFFFAOYSA-N
+LT00695,Dermatan,8,Discontinued,vmost-dili-concern,Unchanged,Most-DILI-Concern,dermatan,,,JCP2022_999999,
+LT01085,Desloratadine,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,desloratadine,JAUOIFJMECXRGI-UHFFFAOYSA-N,JAUOIFJMECXRGI,JCP2022_038571,JAUOIFJMECXRGI-UHFFFAOYSA-N
+LT03658,Deutetrabenazine,0,No match,vno-dili-concern,New,No-DILI-Concern,deutetrabenazine,MKJIEFSOBYUXJB-WEZHFFAMSA-N,MKJIEFSOBYUXJB,JCP2022_054710,MKJIEFSOBYUXJB-UHFFFAOYSA-N
+LT01266,Dexlansoprazole,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,dexlansoprazole,MJIHNNLFOKEZEW-RUZDIDTESA-N,MJIHNNLFOKEZEW,JCP2022_054535,MJIHNNLFOKEZEW-UHFFFAOYSA-N
+LT00327,Dextrose,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,dextrose,WQZGKKKJIJFFOK-GASJEMHNSA-N,WQZGKKKJIJFFOK,JCP2022_100605,WQZGKKKJIJFFOK-UHFFFAOYSA-N
+LT00865,Diazoxide,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,diazoxide,GDLBFKVLRPITMI-UHFFFAOYSA-N,GDLBFKVLRPITMI,JCP2022_024747,GDLBFKVLRPITMI-UHFFFAOYSA-N
+LT00802,Dichlorphenamide,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,dichlorphenamide,GJQPMPFPNINLKP-UHFFFAOYSA-N,GJQPMPFPNINLKP,JCP2022_025933,GJQPMPFPNINLKP-UHFFFAOYSA-N
+LT01285,Didanosine,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,didanosine,BXZVVICBKDXVGW-NKWVEPMBSA-N,BXZVVICBKDXVGW,JCP2022_009404,BXZVVICBKDXVGW-UHFFFAOYSA-N
+LT00085,Diflunisal,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,diflunisal,HUPFGZXOMWLGNK-UHFFFAOYSA-N,HUPFGZXOMWLGNK,JCP2022_032702,HUPFGZXOMWLGNK-UHFFFAOYSA-N
+LT00074,Dimercaprol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,dimercaprol,WQABCVAJNWAXTE-UHFFFAOYSA-N,WQABCVAJNWAXTE,JCP2022_100422,WQABCVAJNWAXTE-UHFFFAOYSA-N
+LT02877,Dimethyl fumarate,4,Warnings & precautions,vmost-dili-concern,New,Most-DILI-Concern,dimethyl fumarate,LDCRTTXIJACKKU-ONEGZZNKSA-N,LDCRTTXIJACKKU,JCP2022_048675,LDCRTTXIJACKKU-UHFFFAOYSA-N
+LT00294,Dipyridamole,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,dipyridamole,IZEKFCXSFNUWAM-UHFFFAOYSA-N,IZEKFCXSFNUWAM,JCP2022_038266,IZEKFCXSFNUWAM-UHFFFAOYSA-N
+LT00295,Disulfiram,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,disulfiram,AUZONCFQVSMFAP-UHFFFAOYSA-N,AUZONCFQVSMFAP,JCP2022_004039,AUZONCFQVSMFAP-UHFFFAOYSA-N
+LT01040,Dofetilide,0,No match,vless-dili-concern,Revised,Less-DILI-Concern,dofetilide,IXTMWRCNAAVVAI-UHFFFAOYSA-N,IXTMWRCNAAVVAI,JCP2022_038041,IXTMWRCNAAVVAI-UHFFFAOYSA-N
+LT03661,Doravirine,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,doravirine,ZIAOVIPSKUPPQW-UHFFFAOYSA-N,ZIAOVIPSKUPPQW,JCP2022_113442,ZIAOVIPSKUPPQW-UHFFFAOYSA-N
+LT00623,Doripenem,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,doripenem,AVAACINZEOAHHE-VFZPANTDSA-N,AVAACINZEOAHHE,JCP2022_004044,AVAACINZEOAHHE-UHFFFAOYSA-N
+LT00464,Doxercalciferol,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,doxercalciferol,HKXBNHCUPKIYDM-CGMHZMFXSA-N,HKXBNHCUPKIYDM,JCP2022_030881,HKXBNHCUPKIYDM-UHFFFAOYSA-N
+LT01317,Droperidol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,droperidol,RMEDXOLNCUSCGS-UHFFFAOYSA-N,RMEDXOLNCUSCGS,JCP2022_079268,RMEDXOLNCUSCGS-UHFFFAOYSA-N
+LT01788,Droxidopa,0,No match,vno-dili-concern,New,No-DILI-Concern,droxidopa,QXWYKJLNLSIPIN-JGVFFNPUSA-N,QXWYKJLNLSIPIN,JCP2022_076605,QXWYKJLNLSIPIN-UHFFFAOYSA-N
+LT01112,Dutasteride,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,dutasteride,JWJOTENAMICLJG-QWBYCMEYSA-N,JWJOTENAMICLJG,JCP2022_042565,JWJOTENAMICLJG-UHFFFAOYSA-N
+LT03662,Duvelisib,4,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,duvelisib,SJVQHLPISAIATJ-ZDUSSCGKSA-N,SJVQHLPISAIATJ,JCP2022_083717,SJVQHLPISAIATJ-UHFFFAOYSA-N
+LT00740,Dyphylline,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,dyphylline,KSCFJBIXMNOVSH-UHFFFAOYSA-N,KSCFJBIXMNOVSH,JCP2022_046649,KSCFJBIXMNOVSH-UHFFFAOYSA-N
+LT01849,Ebrotidine,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,ebrotidine,ZQHFZHPUZXNPMF-UHFFFAOYSA-N,ZQHFZHPUZXNPMF,JCP2022_114987,ZQHFZHPUZXNPMF-UHFFFAOYSA-N
+LT01414,Eculizumab,0,No match,vless-dili-concern,Revised,Less-DILI-Concern,eculizumab,,,JCP2022_999999,
+LT01323,Efavirenz,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,efavirenz,XPOQHMRABVBWPR-ZDUSSCGKSA-N,XPOQHMRABVBWPR,JCP2022_105184,XPOQHMRABVBWPR-UHFFFAOYSA-N
+LT03667,Empagliflozin,0,No match,vno-dili-concern,New,No-DILI-Concern,empagliflozin,OBWASQILIWPZMG-QZMOQZSNSA-N,OBWASQILIWPZMG,JCP2022_062809,OBWASQILIWPZMG-UHFFFAOYSA-N
+LT00515,Emtricitabine,2,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,emtricitabine,XQSPYNMVSIKCOC-NTSWFWBYSA-N,XQSPYNMVSIKCOC,JCP2022_105413,XQSPYNMVSIKCOC-UHFFFAOYSA-N
+LT00381,Enalaprilat,7,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,enalaprilat,LZFZMUMEGBBDTC-QEJZJMRPSA-N,LZFZMUMEGBBDTC,JCP2022_052661,LZFZMUMEGBBDTC-UHFFFAOYSA-N
+LT03669,Encorafenib,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,encorafenib,CMJCXYNUCSMDBY-ZDUSSCGKSA-N,CMJCXYNUCSMDBY,JCP2022_012079,CMJCXYNUCSMDBY-UHFFFAOYSA-N
+LT00954,Enoxaparin sodium,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,enoxaparin sodium,,,JCP2022_999999,
+LT01968,Entacapone,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,entacapone,JRURYQJSLYLRLN-BJMVGYQFSA-N,JRURYQJSLYLRLN,JCP2022_041754,JRURYQJSLYLRLN-UHFFFAOYSA-N
+LT00538,Entecavir,7,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,entecavir,QDGZDCVAUDNJFG-FXQIFTODSA-N,QDGZDCVAUDNJFG,JCP2022_072682,QDGZDCVAUDNJFG-UHFFFAOYSA-N
+LT03670,Entrectinib,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,entrectinib,HAYYBYPASCDWEQ-UHFFFAOYSA-N,HAYYBYPASCDWEQ,JCP2022_029017,HAYYBYPASCDWEQ-UHFFFAOYSA-N
+LT02444,Enzalutamide,0,No match,vno-dili-concern,New,No-DILI-Concern,enzalutamide,WXCXUHSOUPDCQV-UHFFFAOYSA-N,WXCXUHSOUPDCQV,JCP2022_101765,WXCXUHSOUPDCQV-UHFFFAOYSA-N
+LT00742,Epinephrine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,epinephrine,UCTWMZQNUQWSLP-VIFPVBQESA-N,UCTWMZQNUQWSLP,JCP2022_088361,UCTWMZQNUQWSLP-UHFFFAOYSA-N
+LT00999,Eptifibatide,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,eptifibatide,CZKPOZZJODAYPZ-LROMGURASA-N,CZKPOZZJODAYPZ,JCP2022_014451,CZKPOZZJODAYPZ-UHFFFAOYSA-N
+LT03672,Erdafitinib,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,erdafitinib,OLAHOMJCDNXHFI-UHFFFAOYSA-N,OLAHOMJCDNXHFI,JCP2022_064480,OLAHOMJCDNXHFI-UHFFFAOYSA-N
+LT00194,Ergocalciferol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,ergocalciferol,MECHNRXZTMCUDQ-RKHKHRCZSA-N,MECHNRXZTMCUDQ,JCP2022_053540,MECHNRXZTMCUDQ-UHFFFAOYSA-N
+LT03673,Ertugliflozin,0,No match,vno-dili-concern,New,No-DILI-Concern,ertugliflozin,MCIACXAZCBVDEE-CUUWFGFTSA-N,MCIACXAZCBVDEE,JCP2022_053218,MCIACXAZCBVDEE-UHFFFAOYSA-N
+LT02881,Eslicarbazepine acetate,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,eslicarbazepine acetate,QIALRBLEEWJACW-INIZCTEOSA-N,QIALRBLEEWJACW,JCP2022_073582,QIALRBLEEWJACW-UHFFFAOYSA-N
+LT00016,Estradiol valerate,2,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,estradiol valerate,RSEPBGGWRJCQGY-RBRWEJTLSA-N,RSEPBGGWRJCQGY,JCP2022_080395,RSEPBGGWRJCQGY-UHFFFAOYSA-N
+LT02043,Estrone,2,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,estrone,DNXHEGUUPJUMQT-CBZIJGRNSA-N,DNXHEGUUPJUMQT,JCP2022_017097,DNXHEGUUPJUMQT-UHFFFAOYSA-N
+LT01353,Etanercept,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,etanercept,,,JCP2022_999999,
+LT03675,Eteplirsen,0,No match,vno-dili-concern,New,No-DILI-Concern,eteplirsen,,,JCP2022_999999,
+LT01344,Ethacrynic acid,5,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,ethacrynic acid,AVOLMBLBETYQHX-UHFFFAOYSA-N,AVOLMBLBETYQHX,JCP2022_004142,AVOLMBLBETYQHX-UHFFFAOYSA-N
+LT01348,Ethionamide,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,ethionamide,AEOCXXJPGCBFJA-UHFFFAOYSA-N,AEOCXXJPGCBFJA,JCP2022_000878,AEOCXXJPGCBFJA-UHFFFAOYSA-N
+LT00831,Ethosuximide,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,ethosuximide,HAPOVYFOVVWLRS-UHFFFAOYSA-N,HAPOVYFOVVWLRS,JCP2022_028935,HAPOVYFOVVWLRS-UHFFFAOYSA-N
+LT00240,Etodolac,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,etodolac,NNYBQONXHNTVIJ-UHFFFAOYSA-N,NNYBQONXHNTVIJ,JCP2022_060238,NNYBQONXHNTVIJ-UHFFFAOYSA-N
+LT01357,Etomidate,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,etomidate,NPUKDXXFDDZOKR-LLVKDONJSA-N,NPUKDXXFDDZOKR,JCP2022_060588,NPUKDXXFDDZOKR-UHFFFAOYSA-N
+LT00094,Etoposide,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,etoposide,VJJPUSNTGOMMGY-MRVIYFEKSA-N,VJJPUSNTGOMMGY,JCP2022_094347,VJJPUSNTGOMMGY-UHFFFAOYSA-N
+LT00653,Etravirine,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,etravirine,PYGWGZALEOIKDF-UHFFFAOYSA-N,PYGWGZALEOIKDF,JCP2022_071764,PYGWGZALEOIKDF-UHFFFAOYSA-N
+LT00394,Exemestane,4,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,exemestane,BFYIZQONLCFLEV-DAELLWKTSA-N,BFYIZQONLCFLEV,JCP2022_006067,BFYIZQONLCFLEV-UHFFFAOYSA-N
+LT01153,Ezetimibe,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,ezetimibe,OLNTVTPDXPETLC-XPWALMASSA-N,OLNTVTPDXPETLC,JCP2022_064577,OLNTVTPDXPETLC-UHFFFAOYSA-N
+LT01870,Falnidamol,8,Discontinued,vmost-dili-concern,Unchanged,Most-DILI-Concern,falnidamol,FTFRZXFNZVCRSK-UHFFFAOYSA-N,FTFRZXFNZVCRSK,JCP2022_022792,FTFRZXFNZVCRSK-UHFFFAOYSA-N
+LT00270,Famciclovir,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,famciclovir,GGXKWVWZWMLJEH-UHFFFAOYSA-N,GGXKWVWZWMLJEH,JCP2022_025384,GGXKWVWZWMLJEH-UHFFFAOYSA-N
+LT00095,Famotidine,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,famotidine,XUFQPHANEAPEMJ-UHFFFAOYSA-N,XUFQPHANEAPEMJ,JCP2022_106061,XUFQPHANEAPEMJ-UHFFFAOYSA-N
+LT00554,Febuxostat,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,febuxostat,BQSJTQLCZDPROO-UHFFFAOYSA-N,BQSJTQLCZDPROO,JCP2022_008065,BQSJTQLCZDPROO-UHFFFAOYSA-N
+LT00097,Felbamate,7,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,felbamate,WKGXYQFOCVYPAC-UHFFFAOYSA-N,WKGXYQFOCVYPAC,JCP2022_099327,WKGXYQFOCVYPAC-UHFFFAOYSA-N
+LT00098,Fenofibrate,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,fenofibrate,YMTINGFKWWXKFG-UHFFFAOYSA-N,YMTINGFKWWXKFG,JCP2022_109456,YMTINGFKWWXKFG-UHFFFAOYSA-N
+LT00670,Fenofibric acid,2,Warnings & precautions,vless-dili-concern,Revised,Less-DILI-Concern,fenofibric acid,MQOBSOSZFYZQOK-UHFFFAOYSA-N,MQOBSOSZFYZQOK,JCP2022_055885,MQOBSOSZFYZQOK-UHFFFAOYSA-N
+LT00967,Ferumoxides,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,ferumoxides,,,JCP2022_999999,
+LT00966,Ferumoxsil,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,ferumoxsil,,,JCP2022_999999,
+LT03678,Fexinidazole,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,fexinidazole,MIWWSGDADVMLTG-UHFFFAOYSA-N,MIWWSGDADVMLTG,JCP2022_054456,MIWWSGDADVMLTG-UHFFFAOYSA-N
+LT02357,Fidaxomicin,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,fidaxomicin,ZVGNESXIJDCBKN-UUEYKCAUSA-N,ZVGNESXIJDCBKN,JCP2022_115896,ZVGNESXIJDCBKN-UHFFFAOYSA-N
+LT01320,Filgrastim,1,Adverse reactions,vless-dili-concern,Revised,Less-DILI-Concern,filgrastim,,,JCP2022_999999,
+LT00167,Finasteride,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,finasteride,DBEPLOCGEIEOCV-WSBQPABSSA-N,DBEPLOCGEIEOCV,JCP2022_014806,DBEPLOCGEIEOCV-UHFFFAOYSA-N
+LT01372,Fipexide,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,fipexide,BFUJHVVEMMWLHC-UHFFFAOYSA-N,BFUJHVVEMMWLHC,JCP2022_006043,BFUJHVVEMMWLHC-UHFFFAOYSA-N
+LT03680,Flibanserin,0,No match,vno-dili-concern,New,No-DILI-Concern,flibanserin,PPRRDFIXUUSXRA-UHFFFAOYSA-N,PPRRDFIXUUSXRA,JCP2022_070180,PPRRDFIXUUSXRA-UHFFFAOYSA-N
+LT03905,Flortaucipir f-18,0,No match,vno-dili-concern,New,No-DILI-Concern,flortaucipir f-18,GETAAWDSFUCLBS-SJPDSGJFSA-N,GETAAWDSFUCLBS,JCP2022_024999,GETAAWDSFUCLBS-UHFFFAOYSA-N
+LT00179,Fluconazole,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,fluconazole,RFHAOTPXVQNOHP-UHFFFAOYSA-N,RFHAOTPXVQNOHP,JCP2022_078005,RFHAOTPXVQNOHP-UHFFFAOYSA-N
+LT01381,Flucytosine,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,flucytosine,XRECTZIEBJDKEO-UHFFFAOYSA-N,XRECTZIEBJDKEO,JCP2022_105494,XRECTZIEBJDKEO-UHFFFAOYSA-N
+LT01384,Flumazenil,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,flumazenil,OFBIFZUFASYYRE-UHFFFAOYSA-N,OFBIFZUFASYYRE,JCP2022_063388,OFBIFZUFASYYRE-UHFFFAOYSA-N
+LT01029,Fluorouracil,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,fluorouracil,GHASVSINZRGABV-UHFFFAOYSA-N,GHASVSINZRGABV,JCP2022_025400,GHASVSINZRGABV-UHFFFAOYSA-N
+LT00101,Flutamide,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,flutamide,MKXKFYHWDHIYRV-UHFFFAOYSA-N,MKXKFYHWDHIYRV,JCP2022_054801,MKXKFYHWDHIYRV-UHFFFAOYSA-N
+LT03909,Flutemetamol f-18,0,No match,vno-dili-concern,New,No-DILI-Concern,flutemetamol f-18,VVECGOCJFKTUAX-HUYCHCPVSA-N,VVECGOCJFKTUAX,JCP2022_096503,VVECGOCJFKTUAX-UHFFFAOYSA-N
+LT01580,Folic acid,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,folic acid,OVBPIULPVIDEAO-LBPRGKRZSA-N,OVBPIULPVIDEAO,JCP2022_066296,OVBPIULPVIDEAO-UHFFFAOYSA-N
+LT01953,Follitropin alfa/beta,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,follitropin alfa/beta,,,JCP2022_999999,
+LT00494,Fomepizole,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,fomepizole,RIKMMFOAQPJVMX-UHFFFAOYSA-N,RIKMMFOAQPJVMX,JCP2022_078588,RIKMMFOAQPJVMX-UHFFFAOYSA-N
+LT00401,Fulvestrant,7,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,fulvestrant,VWUXBMIQPBEWFH-WCCTWKNTSA-N,VWUXBMIQPBEWFH,JCP2022_096817,VWUXBMIQPBEWFH-UHFFFAOYSA-N
+LT00299,Furosemide,2,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,furosemide,ZZUFCTLCJUWOSV-UHFFFAOYSA-N,ZZUFCTLCJUWOSV,JCP2022_116714,ZZUFCTLCJUWOSV-UHFFFAOYSA-N
+LT00300,Gabapentin,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,gabapentin,UGJMXCAKCUNAIE-UHFFFAOYSA-N,UGJMXCAKCUNAIE,JCP2022_089043,UGJMXCAKCUNAIE-UHFFFAOYSA-N
+LT03684,Gabapentin enacarbil,0,No match,vno-dili-concern,New,No-DILI-Concern,gabapentin enacarbil,TZDUHAJSIBHXDL-UHFFFAOYSA-N,TZDUHAJSIBHXDL,JCP2022_087693,TZDUHAJSIBHXDL-UHFFFAOYSA-N
+LT01401,Galsulfase,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,galsulfase,,,JCP2022_999999,
+LT00402,Gefitinib,4,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,gefitinib,XGALLCVXEZPNRQ-UHFFFAOYSA-N,XGALLCVXEZPNRQ,JCP2022_103415,XGALLCVXEZPNRQ-UHFFFAOYSA-N
+LT00020,Gemfibrozil,4,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,gemfibrozil,HEMJJKBWTPKOJG-UHFFFAOYSA-N,HEMJJKBWTPKOJG,JCP2022_029684,HEMJJKBWTPKOJG-UHFFFAOYSA-N
+LT00477,Gemtuzumab ozogamicin,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,gemtuzumab ozogamicin,,,JCP2022_999999,
+LT03686,Givosiran sodium,3,Warnings & precautions,vless-dili-concern,New,Less-DILI-Concern,givosiran sodium,,,JCP2022_999999,
+LT02092,Glafenine,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,glafenine,GWOFUCIGLDBNKM-UHFFFAOYSA-N,GWOFUCIGLDBNKM,JCP2022_028235,GWOFUCIGLDBNKM-UHFFFAOYSA-N
+LT00985,Glatiramer acetate,3,Adverse reactions,vless-dili-concern,Revised,Less-DILI-Concern,glatiramer acetate,,,JCP2022_999999,
+LT00243,Glipizide,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,glipizide,ZJJXGWJIGJFDTL-UHFFFAOYSA-N,ZJJXGWJIGJFDTL,JCP2022_113701,ZJJXGWJIGJFDTL-UHFFFAOYSA-N
+LT00302,Glyburide,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,glyburide,ZNNLBTZKUZBEKO-UHFFFAOYSA-N,ZNNLBTZKUZBEKO,JCP2022_114461,ZNNLBTZKUZBEKO-UHFFFAOYSA-N
+LT01419,Golimumab,8,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,golimumab,,,JCP2022_999999,
+LT03688,Golodirsen,0,No match,vno-dili-concern,New,No-DILI-Concern,golodirsen,,,JCP2022_999999,
+LT00558,Griseofulvin,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,griseofulvin,DDUHZTYCFQRHIY-RBHXEPJQSA-N,DDUHZTYCFQRHIY,JCP2022_015269,DDUHZTYCFQRHIY-UHFFFAOYSA-N
+LT01100,Guaifenesin,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,guaifenesin,HSRJKNPTNIJEKV-UHFFFAOYSA-N,HSRJKNPTNIJEKV,JCP2022_032332,HSRJKNPTNIJEKV-UHFFFAOYSA-N
+LT02427,Haloperidol decanoate,3,Adverse reactions,vless-dili-concern,Revised,Less-DILI-Concern,haloperidol decanoate,GUTXTARXLVFHDK-UHFFFAOYSA-N,GUTXTARXLVFHDK,JCP2022_027907,GUTXTARXLVFHDK-UHFFFAOYSA-N
+LT02382,Hetastarch,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,hetastarch,,,JCP2022_999999,
+LT00725,Hyaluronidase,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,hyaluronidase,,,JCP2022_999999,
+LT02913,Hyaluronidase recombinant human,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,hyaluronidase recombinant human,,,JCP2022_999999,
+LT00814,Hydroflumethiazide,2,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,hydroflumethiazide,DMDGGSIALPNSEE-UHFFFAOYSA-N,DMDGGSIALPNSEE,JCP2022_016807,DMDGGSIALPNSEE-UHFFFAOYSA-N
+LT00106,Hydroxyurea,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,hydroxyurea,VSNHCAURESNICA-UHFFFAOYSA-N,VSNHCAURESNICA,JCP2022_095995,VSNHCAURESNICA-UHFFFAOYSA-N
+LT01378,Ibritumomab tiuxetan,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,ibritumomab tiuxetan,,,JCP2022_999999,
+LT02898,Ibrutinib,7,Adverse reactions,vmost-dili-concern,New,Most-DILI-Concern,ibrutinib,XYFPWWZEPKGCCK-GOSISDBHSA-N,XYFPWWZEPKGCCK,JCP2022_106816,XYFPWWZEPKGCCK-UHFFFAOYSA-N
+LT00199,Ibuprofen,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,ibuprofen,HEFNNWSXXWATRW-UHFFFAOYSA-N,HEFNNWSXXWATRW,JCP2022_029646,HEFNNWSXXWATRW-UHFFFAOYSA-N
+LT03610,Idelalisib,8,Box warning,vmost-dili-concern,New,Most-DILI-Concern,idelalisib,IFSDAJWBUCMOAH-HNNXBMFYSA-N,IFSDAJWBUCMOAH,JCP2022_034787,IFSDAJWBUCMOAH-UHFFFAOYSA-N
+LT01409,Idursulfase,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,idursulfase,,,JCP2022_999999,
+LT00562,Ifosfamide,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,ifosfamide,HOMGKSMUEGBAAB-UHFFFAOYSA-N,HOMGKSMUEGBAAB,JCP2022_031539,HOMGKSMUEGBAAB-UHFFFAOYSA-N
+LT00654,Iloperidone,2,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,iloperidone,XMXHEBAFVSFQEX-UHFFFAOYSA-N,XMXHEBAFVSFQEX,JCP2022_104655,XMXHEBAFVSFQEX-UHFFFAOYSA-N
+LT02384,Imiglucerase,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,imiglucerase,,,JCP2022_999999,
+LT03691,Inclisiran sodium,4,Adverse reactions,vless-dili-concern,New,Less-DILI-Concern,inclisiran sodium,,,JCP2022_999999,
+LT01444,Indapamide,5,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,indapamide,NDDAHWYSQHTHNT-UHFFFAOYSA-N,NDDAHWYSQHTHNT,JCP2022_058212,NDDAHWYSQHTHNT-UHFFFAOYSA-N
+LT00022,Indomethacin,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,indomethacin,CGIGDMFJXJATDK-UHFFFAOYSA-N,CGIGDMFJXJATDK,JCP2022_010954,CGIGDMFJXJATDK-UHFFFAOYSA-N
+LT01350,Infliximab,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,infliximab,,,JCP2022_999999,
+LT03693,Inotersen sodium,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,inotersen sodium,,,JCP2022_999999,
+LT01311,"Interferon alfa-2a, recombinant",8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,"interferon alfa-2a, recombinant",,,JCP2022_999999,
+LT01336,Interferon alfacon-1,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,interferon alfacon-1,,,JCP2022_999999,
+LT01332,Interferon beta-1a,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,interferon beta-1a,,,JCP2022_999999,
+LT01328,Interferon beta-1b,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,interferon beta-1b,,,JCP2022_999999,
+LT01354,Interferon gamma-1b,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,interferon gamma-1b,,,JCP2022_999999,
+LT00419,Ioversol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,ioversol,AMDBBAQNWSUWGN-UHFFFAOYSA-N,AMDBBAQNWSUWGN,JCP2022_002310,AMDBBAQNWSUWGN-UHFFFAOYSA-N
+LT00109,Iproniazid,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,iproniazid,NYMGNSNKLVNMIA-UHFFFAOYSA-N,NYMGNSNKLVNMIA,JCP2022_062174,NYMGNSNKLVNMIA-UHFFFAOYSA-N
+LT01005,Irbesartan,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,irbesartan,YOSHYTLCDANDAN-UHFFFAOYSA-N,YOSHYTLCDANDAN,JCP2022_109806,YOSHYTLCDANDAN-UHFFFAOYSA-N
+LT01469,Isocarboxazid,5,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,isocarboxazid,XKFPYPQQHFEXRZ-UHFFFAOYSA-N,XKFPYPQQHFEXRZ,JCP2022_104184,XKFPYPQQHFEXRZ-UHFFFAOYSA-N
+LT00306,Isoniazid,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,isoniazid,QRXWMOHMRWLFEY-UHFFFAOYSA-N,QRXWMOHMRWLFEY,JCP2022_075502,QRXWMOHMRWLFEY-UHFFFAOYSA-N
+LT00818,Isosorbide dinitrate,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,isosorbide dinitrate,MOYKHGMNXAOIAT-JGWLITMVSA-N,MOYKHGMNXAOIAT,JCP2022_055590,MOYKHGMNXAOIAT-UHFFFAOYSA-N
+LT00340,Isosorbide mononitrate,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,isosorbide mononitrate,YWXYYJSYQOXTPL-SLPGGIOYSA-N,YWXYYJSYQOXTPL,JCP2022_111406,YWXYYJSYQOXTPL-UHFFFAOYSA-N
+LT00234,Isotretinoin,5,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,isotretinoin,SHGAZHPCJJPHSC-XFYACQKRSA-N,SHGAZHPCJJPHSC,JCP2022_083214,SHGAZHPCJJPHSC-UHFFFAOYSA-N
+LT03695,Istradefylline,0,No match,vno-dili-concern,New,No-DILI-Concern,istradefylline,IQVRBWUUXZMOPW-PKNBQFBNSA-N,IQVRBWUUXZMOPW,JCP2022_036825,IQVRBWUUXZMOPW-UHFFFAOYSA-N
+LT00182,Itraconazole,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,itraconazole,VHVPQPYKVGDNFY-ZPGVKDDISA-N,VHVPQPYKVGDNFY,JCP2022_094050,VHVPQPYKVGDNFY-UHFFFAOYSA-N
+LT02431,Ivacaftor,3,Warnings & precautions,vless-dili-concern,New,Less-DILI-Concern,ivacaftor,PURKAOJPTOLRMP-UHFFFAOYSA-N,PURKAOJPTOLRMP,JCP2022_071066,PURKAOJPTOLRMP-UHFFFAOYSA-N
+LT00568,Ivermectin,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,ivermectin,,,JCP2022_999999,
+LT03696,Ivosidenib,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,ivosidenib,WIJZXSAJMHAVGX-DHLKQENFSA-N,WIJZXSAJMHAVGX,JCP2022_098964,WIJZXSAJMHAVGX-UHFFFAOYSA-N
+LT02203,Ixabepilone,7,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,ixabepilone,FABUFPQFXZVHFB-PVYNADRNSA-N,FABUFPQFXZVHFB,JCP2022_019314,FABUFPQFXZVHFB-UHFFFAOYSA-N
+LT03697,Ixazomib citrate,5,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,ixazomib citrate,MBOMYENWWXQSNW-AWEZNQCLSA-N,MBOMYENWWXQSNW,JCP2022_053079,MBOMYENWWXQSNW-UHFFFAOYSA-N
+LT01477,Kanamycin,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,kanamycin,SBUJHOSQTJFQJX-NOAMYHISSA-N,SBUJHOSQTJFQJX,JCP2022_082166,SBUJHOSQTJFQJX-UHFFFAOYSA-N
+LT00111,Ketoconazole,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,ketoconazole,XMAYWYJOQHXEEK-ZEQKJWHPSA-N,XMAYWYJOQHXEEK,JCP2022_104490,XMAYWYJOQHXEEK-UHFFFAOYSA-N
+LT00023,Ketoprofen,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,ketoprofen,DKYWVDODHFEZIM-UHFFFAOYSA-N,DKYWVDODHFEZIM,JCP2022_016618,DKYWVDODHFEZIM-UHFFFAOYSA-N
+LT02745,Lactitol,0,No match,vno-dili-concern,New,No-DILI-Concern,lactitol,VQHSOMBJVWLPSR-JVCRWLNRSA-N,VQHSOMBJVWLPSR,JCP2022_095595,VQHSOMBJVWLPSR-UHFFFAOYSA-N
+LT00886,Lactulose,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,lactulose,JCQLYHFGKNRPGE-FCVZTGTOSA-N,JCQLYHFGKNRPGE,JCP2022_038904,JCQLYHFGKNRPGE-UHFFFAOYSA-N
+LT00569,Lamivudine,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,lamivudine,JTEGQNOMFQHVDC-NKWVEPMBSA-N,JTEGQNOMFQHVDC,JCP2022_041984,JTEGQNOMFQHVDC-UHFFFAOYSA-N
+LT01481,Lamotrigine,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,lamotrigine,PYZRQGJRPPTADH-UHFFFAOYSA-N,PYZRQGJRPPTADH,JCP2022_071888,PYZRQGJRPPTADH-UHFFFAOYSA-N
+LT00307,Lansoprazole,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,lansoprazole,MJIHNNLFOKEZEW-UHFFFAOYSA-N,MJIHNNLFOKEZEW,JCP2022_054535,MJIHNNLFOKEZEW-UHFFFAOYSA-N
+LT02907,Laronidase,4,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,laronidase,,,JCP2022_999999,
+LT00933,L-Cysteine,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,l-cysteine,XUJNEKJLAYXESH-REOHCLBHSA-N,XUJNEKJLAYXESH,JCP2022_106092,XUJNEKJLAYXESH-UHFFFAOYSA-N
+LT00113,Leflunomide,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,leflunomide,VHOGYURTWQBHIL-UHFFFAOYSA-N,VHOGYURTWQBHIL,JCP2022_094002,VHOGYURTWQBHIL-UHFFFAOYSA-N
+LT01238,Lenalidomide,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,lenalidomide,GOTYRUGSSMKFNF-UHFFFAOYSA-N,GOTYRUGSSMKFNF,JCP2022_026844,GOTYRUGSSMKFNF-UHFFFAOYSA-N
+LT03701,Letermovir,0,No match,vless-dili-concern,New,Less-DILI-Concern,letermovir,FWYSMLBETOMXAG-QHCPKHFHSA-N,FWYSMLBETOMXAG,JCP2022_023511,FWYSMLBETOMXAG-UHFFFAOYSA-N
+LT00572,Letrozole,2,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,letrozole,HPJKCIUCZWXJDR-UHFFFAOYSA-N,HPJKCIUCZWXJDR,JCP2022_031708,HPJKCIUCZWXJDR-UHFFFAOYSA-N
+LT01059,Levetiracetam,8,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,levetiracetam,HPHUVLMMVZITSG-LURJTMIESA-N,HPHUVLMMVZITSG,JCP2022_031690,HPHUVLMMVZITSG-UHFFFAOYSA-N
+LT01486,Levocarnitine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,levocarnitine,PHIQHXFUZVPYII-ZCFIWIBFSA-N,PHIQHXFUZVPYII,JCP2022_068588,PHIQHXFUZVPYII-UHFFFAOYSA-N
+LT01486,Levocarnitine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,levocarnitine,PHIQHXFUZVPYII-ZCFIWIBFSA-N,PHIQHXFUZVPYII,JCP2022_068589,PHIQHXFUZVPYII-UHFFFAOYSA-O
+LT01488,Levofloxacin,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,levofloxacin,GSDSWSVVBLHKDQ-JTQLQIEISA-N,GSDSWSVVBLHKDQ,JCP2022_027423,GSDSWSVVBLHKDQ-UHFFFAOYSA-N
+LT02437,Levoleucovorin,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,levoleucovorin,VVIAGPKUTFNRDU-STQMWFEESA-N,VVIAGPKUTFNRDU,JCP2022_096540,VVIAGPKUTFNRDU-UHFFFAOYSA-N
+LT00482,L-glutamine,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,l-glutamine,ZDXPYRJPNDTMRX-VKHMYHEASA-N,ZDXPYRJPNDTMRX,JCP2022_112702,ZDXPYRJPNDTMRX-UHFFFAOYSA-N
+LT01905,Lidocaine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,lidocaine,NNJVILVZKWQKPM-UHFFFAOYSA-N,NNJVILVZKWQKPM,JCP2022_060129,NNJVILVZKWQKPM-UHFFFAOYSA-N
+LT02412,Linaclotide,0,No match,vno-dili-concern,New,No-DILI-Concern,linaclotide,KXGCNMMJRFDFNR-WDRJZQOASA-N,KXGCNMMJRFDFNR,JCP2022_047573,KXGCNMMJRFDFNR-UHFFFAOYSA-N
+LT02445,Linagliptin,0,No match,vless-dili-concern,New,Less-DILI-Concern,linagliptin,LTXREWYXXSTFRX-QGZVFWFLSA-N,LTXREWYXXSTFRX,JCP2022_051700,LTXREWYXXSTFRX-UHFFFAOYSA-N
+LT01077,Linezolid,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,linezolid,TYZROVQLWOKYKF-ZDUSSCGKSA-N,TYZROVQLWOKYKF,JCP2022_087664,TYZROVQLWOKYKF-UHFFFAOYSA-N
+LT01492,Lisinopril,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,lisinopril,RLAWWYSOJDYHDC-BZSNNMDCSA-N,RLAWWYSOJDYHDC,JCP2022_079050,RLAWWYSOJDYHDC-UHFFFAOYSA-N
+LT00575,Lomustine,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,lomustine,GQYIWUVLTXOXAJ-UHFFFAOYSA-N,GQYIWUVLTXOXAJ,JCP2022_027211,GQYIWUVLTXOXAJ-UHFFFAOYSA-N
+LT03703,Lonafarnib,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,lonafarnib,DHMTURDWPRKSOA-RUZDIDTESA-N,DHMTURDWPRKSOA,JCP2022_015955,DHMTURDWPRKSOA-UHFFFAOYSA-N
+LT01498,Loratadine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,loratadine,JCCNYMKQOSZNPW-UHFFFAOYSA-N,JCCNYMKQOSZNPW,JCP2022_038813,JCCNYMKQOSZNPW-UHFFFAOYSA-N
+LT03704,Lorlatinib,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,lorlatinib,IIXWYSCJSQVBQM-LLVKDONJSA-N,IIXWYSCJSQVBQM,JCP2022_035351,IIXWYSCJSQVBQM-UHFFFAOYSA-N
+LT00576,Lovastatin,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,lovastatin,PCZOHLXUXFIOCF-BXMDZJJMSA-N,PCZOHLXUXFIOCF,JCP2022_067776,PCZOHLXUXFIOCF-UHFFFAOYSA-N
+LT01240,Lubiprostone,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,lubiprostone,WGFOBBZOWHGYQH-MXHNKVEKSA-N,WGFOBBZOWHGYQH,JCP2022_098546,WGFOBBZOWHGYQH-UHFFFAOYSA-N
+LT03705,Lumasiran sodium,0,No match,vno-dili-concern,New,No-DILI-Concern,lumasiran sodium,,,JCP2022_999999,
+LT00686,Lumiracoxib,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,lumiracoxib,KHPKQFYUPIUARC-UHFFFAOYSA-N,KHPKQFYUPIUARC,JCP2022_044676,KHPKQFYUPIUARC-UHFFFAOYSA-N
+LT03708,Lusutrombopag,0,No match,vno-dili-concern,New,No-DILI-Concern,lusutrombopag,NOZIJMHMKORZBA-KJCUYJGMSA-N,NOZIJMHMKORZBA,JCP2022_060440,NOZIJMHMKORZBA-UHFFFAOYSA-N
+LT02451,Macitentan,7,Warnings & precautions,vmost-dili-concern,New,Most-DILI-Concern,macitentan,JGCMEBMXRHSZKX-UHFFFAOYSA-N,JGCMEBMXRHSZKX,JCP2022_039570,JGCMEBMXRHSZKX-UHFFFAOYSA-N
+LT00024,Mannitol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,mannitol,FBPFZTCFMRRESA-KVTDHHQDSA-N,FBPFZTCFMRRESA,JCP2022_019589,FBPFZTCFMRRESA-UHFFFAOYSA-N
+LT00640,Maraviroc,3,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,maraviroc,GSNHKUDZZFZSJB-HLMSNRGBSA-N,GSNHKUDZZFZSJB,JCP2022_027492,GSNHKUDZZFZSJB-UHFFFAOYSA-N
+LT00308,Mebendazole,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,mebendazole,OPXLLQIJSORQAM-UHFFFAOYSA-N,OPXLLQIJSORQAM,JCP2022_065384,OPXLLQIJSORQAM-UHFFFAOYSA-N
+LT01227,Mecasermin recombinant,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,mecasermin recombinant,,,JCP2022_999999,
+LT00116,Mefenamic acid,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,mefenamic acid,HYYBABOKPJLUIN-UHFFFAOYSA-N,HYYBABOKPJLUIN,JCP2022_033540,HYYBABOKPJLUIN-UHFFFAOYSA-N
+LT01517,Melphalan,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,melphalan,SGDBTWWWUNNDEQ-LBPRGKRZSA-N,SGDBTWWWUNNDEQ,JCP2022_082988,SGDBTWWWUNNDEQ-UHFFFAOYSA-N
+LT01520,Mephenytoin,5,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,mephenytoin,GMHKMTDVRCWUDX-UHFFFAOYSA-N,GMHKMTDVRCWUDX,JCP2022_026410,GMHKMTDVRCWUDX-UHFFFAOYSA-N
+LT00003,Mercaptopurine,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,mercaptopurine,GLVAUDGFNGKCSF-UHFFFAOYSA-N,GLVAUDGFNGKCSF,JCP2022_026330,GLVAUDGFNGKCSF-UHFFFAOYSA-N
+LT01525,Meropenem,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,meropenem,DMJNNHOOLUXYBV-PQTSNVLCSA-N,DMJNNHOOLUXYBV,JCP2022_016848,DMJNNHOOLUXYBV-UHFFFAOYSA-N
+LT00414,Mesalamine,7,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,mesalamine,KBOPZPXVLCULAV-UHFFFAOYSA-N,KBOPZPXVLCULAV,JCP2022_043538,KBOPZPXVLCULAV-UHFFFAOYSA-N
+LT00841,Metaxalone,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,metaxalone,IMWZZHHPURKASS-UHFFFAOYSA-N,IMWZZHHPURKASS,JCP2022_036081,IMWZZHHPURKASS-UHFFFAOYSA-N
+LT01532,Methazolamide,7,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,methazolamide,FLOSMHQXBMRNHR-UHFFFAOYSA-N,FLOSMHQXBMRNHR,JCP2022_021425,FLOSMHQXBMRNHR-UHFFFAOYSA-N
+LT00580,Methimazole,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,methimazole,PMRYVIKBURPHAH-UHFFFAOYSA-N,PMRYVIKBURPHAH,JCP2022_069626,PMRYVIKBURPHAH-UHFFFAOYSA-N
+LT01468,Methionine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,methionine,FFEARJCKVFRZRR-BYPYZUCNSA-N,FFEARJCKVFRZRR,JCP2022_020248,FFEARJCKVFRZRR-UHFFFAOYSA-N
+LT00581,Methocarbamol,5,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,methocarbamol,GNXFOGHNGIVQEH-UHFFFAOYSA-N,GNXFOGHNGIVQEH,JCP2022_026681,GNXFOGHNGIVQEH-UHFFFAOYSA-N
+LT01537,Methoxsalen,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,methoxsalen,QXKHYNVANLEOEG-UHFFFAOYSA-N,QXKHYNVANLEOEG,JCP2022_076523,QXKHYNVANLEOEG-UHFFFAOYSA-N
+LT00833,Methyclothiazide,2,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,methyclothiazide,CESYKOGBSMNBPD-UHFFFAOYSA-N,CESYKOGBSMNBPD,JCP2022_010643,CESYKOGBSMNBPD-UHFFFAOYSA-N
+LT00121,Methyldopa,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,methyldopa,CJCSPKMFHVPWAR-JTQLQIEISA-N,CJCSPKMFHVPWAR,JCP2022_011454,CJCSPKMFHVPWAR-UHFFFAOYSA-N
+LT02046,Metolazone,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,metolazone,AQCHWTWZEMGIFD-UHFFFAOYSA-N,AQCHWTWZEMGIFD,JCP2022_003070,AQCHWTWZEMGIFD-UHFFFAOYSA-N
+LT00584,Metronidazole,3,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,metronidazole,VAOCPAMSLUNLGC-UHFFFAOYSA-N,VAOCPAMSLUNLGC,JCP2022_092705,VAOCPAMSLUNLGC-UHFFFAOYSA-N
+LT00838,Metyrapone,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,metyrapone,FJLBFSROUSIWMA-UHFFFAOYSA-N,FJLBFSROUSIWMA,JCP2022_021039,FJLBFSROUSIWMA-UHFFFAOYSA-N
+LT00895,Metyrosine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,metyrosine,NHTGHBARYWONDQ-JTQLQIEISA-N,NHTGHBARYWONDQ,JCP2022_059079,NHTGHBARYWONDQ-UHFFFAOYSA-N
+LT03751,Midostaurin,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,midostaurin,BMGQWWVMWDBQGC-IIFHNQTCSA-N,BMGQWWVMWDBQGC,JCP2022_007256,BMGQWWVMWDBQGC-UHFFFAOYSA-N
+LT00992,Miglitol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,miglitol,IBAQFPQHRJAVAV-ULAWRXDQSA-N,IBAQFPQHRJAVAV,JCP2022_033936,IBAQFPQHRJAVAV-UHFFFAOYSA-N
+LT02956,Miltefosine,4,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,miltefosine,PQLXHQMOHUQAKB-UHFFFAOYSA-N,PQLXHQMOHUQAKB,JCP2022_070319,PQLXHQMOHUQAKB-UHFFFAOYSA-N
+LT02388,Mirabegron,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,mirabegron,PBAPPPCECJKMCM-IBGZPJMESA-N,PBAPPPCECJKMCM,JCP2022_067419,PBAPPPCECJKMCM-UHFFFAOYSA-N
+LT01560,Mirtazapine,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,mirtazapine,RONZAEMNMFQXRA-UHFFFAOYSA-N,RONZAEMNMFQXRA,JCP2022_079716,RONZAEMNMFQXRA-UHFFFAOYSA-N
+LT00922,Misoprostol,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,misoprostol,OJLOPKGSLYJEMD-URPKTTJQSA-N,OJLOPKGSLYJEMD,JCP2022_064183,OJLOPKGSLYJEMD-UHFFFAOYSA-N
+LT01564,Mitotane,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,mitotane,JWBOIMRXGHLCPP-UHFFFAOYSA-N,JWBOIMRXGHLCPP,JCP2022_042499,JWBOIMRXGHLCPP-UHFFFAOYSA-N
+LT03715,Moxidectin,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,moxidectin,YZBLFMPOMVTDJY-LSGXYNIPSA-N,YZBLFMPOMVTDJY,JCP2022_111812,YZBLFMPOMVTDJY-UHFFFAOYSA-N
+LT01574,Moxisylyte,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,moxisylyte,VRYMTAVOXVTQEF-UHFFFAOYSA-N,VRYMTAVOXVTQEF,JCP2022_095903,VRYMTAVOXVTQEF-UHFFFAOYSA-N
+LT01326,Muromonab-cd3,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,muromonab-cd3,,,JCP2022_999999,
+LT01581,Nabumetone,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,nabumetone,BLXXJMDCKKHMKV-UHFFFAOYSA-N,BLXXJMDCKKHMKV,JCP2022_007196,BLXXJMDCKKHMKV-UHFFFAOYSA-N
+LT01582,Nadolol,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,nadolol,VWPOSFSPZNDTMJ-UCWKZMIHSA-N,VWPOSFSPZNDTMJ,JCP2022_096777,VWPOSFSPZNDTMJ-UHFFFAOYSA-N
+LT01587,Nalidixic acid,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,nalidixic acid,MHWLWQUZZRMNGJ-UHFFFAOYSA-N,MHWLWQUZZRMNGJ,JCP2022_054276,MHWLWQUZZRMNGJ-UHFFFAOYSA-N
+LT00593,Naproxen,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,naproxen,CMWTZPSULFXXJA-VIFPVBQESA-N,CMWTZPSULFXXJA,JCP2022_012183,CMWTZPSULFXXJA-UHFFFAOYSA-N
+LT01393,Natalizumab,5,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,natalizumab,,,JCP2022_999999,
+LT00594,Nateglinide,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,nateglinide,OELFLUMRDSZNSF-OFLPRAFFSA-N,OELFLUMRDSZNSF,JCP2022_063281,OELFLUMRDSZNSF-UHFFFAOYSA-N
+LT01233,Nelarabine,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,nelarabine,IXOXBSCIXZEQEQ-UHTZMRCNSA-N,IXOXBSCIXZEQEQ,JCP2022_038015,IXOXBSCIXZEQEQ-UHFFFAOYSA-N
+LT00260,Nevirapine,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,nevirapine,NQDJXKOVJZTUJA-UHFFFAOYSA-N,NQDJXKOVJZTUJA,JCP2022_060649,NQDJXKOVJZTUJA-UHFFFAOYSA-N
+LT00312,Niacin,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,niacin,PVNIIMVLHYAWGP-UHFFFAOYSA-N,PVNIIMVLHYAWGP,JCP2022_071220,PVNIIMVLHYAWGP-UHFFFAOYSA-N
+LT01594,Nialamide,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,nialamide,NOIIUHRQUVNIDD-UHFFFAOYSA-N,NOIIUHRQUVNIDD,JCP2022_060311,NOIIUHRQUVNIDD-UHFFFAOYSA-N
+LT02164,Nifurtimox,0,No match,vno-dili-concern,New,No-DILI-Concern,nifurtimox,ARFHIAQFJWUCFH-IZZDOVSWSA-N,ARFHIAQFJWUCFH,JCP2022_003280,ARFHIAQFJWUCFH-UHFFFAOYSA-N
+LT01600,Nilutamide,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,nilutamide,XWXYUMMDTVBTOU-UHFFFAOYSA-N,XWXYUMMDTVBTOU,JCP2022_106594,XWXYUMMDTVBTOU-UHFFFAOYSA-N
+LT00314,Nimesulide,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,nimesulide,HYWYRSMBCFDLJT-UHFFFAOYSA-N,HYWYRSMBCFDLJT,JCP2022_033532,HYWYRSMBCFDLJT-UHFFFAOYSA-N
+LT01184,Nitazoxanide,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,nitazoxanide,YQNQNVDNTFHQSW-UHFFFAOYSA-N,YQNQNVDNTFHQSW,JCP2022_110159,YQNQNVDNTFHQSW-UHFFFAOYSA-N
+LT01092,Nitisinone,7,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,nitisinone,OUBCNLGXQFSTLU-UHFFFAOYSA-N,OUBCNLGXQFSTLU,JCP2022_066128,OUBCNLGXQFSTLU-UHFFFAOYSA-N
+LT01611,Nomifensine,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,nomifensine,XXPANQJNYNUNES-UHFFFAOYSA-N,XXPANQJNYNUNES,JCP2022_106708,XXPANQJNYNUNES-UHFFFAOYSA-N
+LT01614,Norfloxacin,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,norfloxacin,OGJPXUAPXNRGGI-UHFFFAOYSA-N,OGJPXUAPXNRGGI,JCP2022_063629,OGJPXUAPXNRGGI-UHFFFAOYSA-N
+LT03720,Nusinersen sodium,0,No match,vno-dili-concern,New,No-DILI-Concern,nusinersen sodium,,,JCP2022_999999,
+LT00602,Nystatin,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,nystatin,VQOXZBDYSJBXMA-RKEBNKJGSA-N,VQOXZBDYSJBXMA,JCP2022_095644,VQOXZBDYSJBXMA-UHFFFAOYSA-N
+LT03603,Obeticholic acid,8,Box warning,vmost-dili-concern,New,Most-DILI-Concern,obeticholic acid,ZXERDUOLZKYMJM-ZWECCWDJSA-N,ZXERDUOLZKYMJM,JCP2022_116248,ZXERDUOLZKYMJM-UHFFFAOYSA-N
+LT01421,Ofatumumab,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,ofatumumab,,,JCP2022_999999,
+LT01620,Ofloxacin,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,ofloxacin,GSDSWSVVBLHKDQ-UHFFFAOYSA-N,GSDSWSVVBLHKDQ,JCP2022_027423,GSDSWSVVBLHKDQ-UHFFFAOYSA-N
+LT03722,Olaparib,0,No match,vless-dili-concern,New,Less-DILI-Concern,olaparib,FDLYAMZZIXQODN-UHFFFAOYSA-N,FDLYAMZZIXQODN,JCP2022_019945,FDLYAMZZIXQODN-UHFFFAOYSA-N
+LT01102,Olmesartan medoxomil,4,Adverse reactions,vless-dili-concern,Revised,Less-DILI-Concern,olmesartan medoxomil,UQGKUQLKSCSZGY-UHFFFAOYSA-N,UQGKUQLKSCSZGY,JCP2022_090839,UQGKUQLKSCSZGY-UHFFFAOYSA-N
+LT02145,Omacetaxine mepesuccinate,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,omacetaxine mepesuccinate,HYFHYPWGAURHIV-JFIAXGOJSA-N,HYFHYPWGAURHIV,JCP2022_033400,HYFHYPWGAURHIV-UHFFFAOYSA-N
+LT01377,Omalizumab,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,omalizumab,,,JCP2022_999999,
+LT00206,Omeprazole,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,omeprazole,SUBDBMMJDZJVOS-UHFFFAOYSA-N,SUBDBMMJDZJVOS,JCP2022_085640,SUBDBMMJDZJVOS-UHFFFAOYSA-N
+LT03725,Opicapone,0,No match,vno-dili-concern,New,No-DILI-Concern,opicapone,ASOADIZOVZTJSR-UHFFFAOYSA-N,ASOADIZOVZTJSR,JCP2022_003558,ASOADIZOVZTJSR-UHFFFAOYSA-N
+LT01339,Oprelvekin,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,oprelvekin,,,JCP2022_999999,
+LT02216,Orlistat,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,orlistat,AHLBNYSZXLDEJQ-FWEHEUNISA-N,AHLBNYSZXLDEJQ,JCP2022_001423,AHLBNYSZXLDEJQ-UHFFFAOYSA-N
+LT02880,Ospemifene,0,No match,vno-dili-concern,New,No-DILI-Concern,ospemifene,LUMKNAVTFCDUIE-VHXPQNKSSA-N,LUMKNAVTFCDUIE,JCP2022_051800,LUMKNAVTFCDUIE-UHFFFAOYSA-N
+LT00429,Oxaprozin,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,oxaprozin,OFPXSFXSNFPTHF-UHFFFAOYSA-N,OFPXSFXSNFPTHF,JCP2022_063493,OFPXSFXSNFPTHF-UHFFFAOYSA-N
+LT01056,Oxcarbazepine,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,oxcarbazepine,CTRLABGOLIVAIY-UHFFFAOYSA-N,CTRLABGOLIVAIY,JCP2022_013346,CTRLABGOLIVAIY-UHFFFAOYSA-N
+LT00690,Oxyphenisatin,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,oxyphenisatin,SJDACOMXKWHBOW-UHFFFAOYSA-N,SJDACOMXKWHBOW,JCP2022_083593,SJDACOMXKWHBOW-UHFFFAOYSA-N
+LT00827,Oxytocin,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,oxytocin,XNOPRXBHLZRZKH-DSZYJQQASA-N,XNOPRXBHLZRZKH,JCP2022_104794,XNOPRXBHLZRZKH-UHFFFAOYSA-N
+LT00702,Pafuraidine,8,Discontinued,vmost-dili-concern,Unchanged,Most-DILI-Concern,pafuraidine,,,JCP2022_999999,
+LT03594,Palbociclib,3,Adverse reactions,vless-dili-concern,New,Less-DILI-Concern,palbociclib,AHJRHEGDXFFMBM-UHFFFAOYSA-N,AHJRHEGDXFFMBM,JCP2022_001418,AHJRHEGDXFFMBM-UHFFFAOYSA-N
+LT01392,Palifermin,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,palifermin,,,JCP2022_999999,
+LT01252,Paliperidone,0,No match,vless-dili-concern,Revised,Less-DILI-Concern,paliperidone,PMXMIIMHBWHSKN-UHFFFAOYSA-N,PMXMIIMHBWHSKN,JCP2022_069672,PMXMIIMHBWHSKN-UHFFFAOYSA-N
+LT01349,Palivizumab,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,palivizumab,,,JCP2022_999999,
+LT00674,Pancrelipase,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,pancrelipase,,,JCP2022_999999,
+LT01408,Panitumumab,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,panitumumab,,,JCP2022_999999,
+LT03730,Patiromer sorbitex calcium,0,No match,vno-dili-concern,New,No-DILI-Concern,patiromer sorbitex calcium,,,JCP2022_999999,
+LT03731,Patisiran sodium,0,No match,vno-dili-concern,New,No-DILI-Concern,patisiran sodium,,,JCP2022_999999,
+LT00941,Pegademase bovine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,pegademase bovine,,,JCP2022_999999,
+LT01322,Pegaspargase,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,pegaspargase,,,JCP2022_999999,
+LT03732,Pegcetacoplan,0,No match,vno-dili-concern,New,No-DILI-Concern,pegcetacoplan,,,JCP2022_999999,
+LT01380,Pegfilgrastim,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,pegfilgrastim,,,JCP2022_999999,
+LT01376,Peginterferon alfa-2a,7,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,peginterferon alfa-2a,,,JCP2022_999999,
+LT01367,Peginterferon alfa-2b,4,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,peginterferon alfa-2b,,,JCP2022_999999,
+LT01069,Pegvisomant,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,pegvisomant,,,JCP2022_999999,
+LT00488,Penicillamine,2,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,penicillamine,VVNCNSJFMMFHPL-VKHMYHEASA-N,VVNCNSJFMMFHPL,JCP2022_096577,VVNCNSJFMMFHPL-UHFFFAOYSA-N
+LT00869,Pentagastrin,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,pentagastrin,NEYNJQRKHLUJRU-DZUOILHNSA-N,NEYNJQRKHLUJRU,JCP2022_058547,NEYNJQRKHLUJRU-UHFFFAOYSA-N
+LT00956,Pentosan polysulfate sodium,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,pentosan polysulfate sodium,,,JCP2022_999999,
+LT01651,Pentostatin,3,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,pentostatin,FPVKHBSQESCIEP-JQCXWYLXSA-N,FPVKHBSQESCIEP,JCP2022_022191,FPVKHBSQESCIEP-UHFFFAOYSA-N
+LT01655,Perphenazine,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,perphenazine,RGCVKNLCSQQDEP-UHFFFAOYSA-N,RGCVKNLCSQQDEP,JCP2022_078143,RGCVKNLCSQQDEP-UHFFFAOYSA-N
+LT00805,Phentermine resin complex,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,phentermine resin complex,,,JCP2022_999999,
+LT00032,Phenytoin,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,phenytoin,CXOFVDLJLONNDW-UHFFFAOYSA-N,CXOFVDLJLONNDW,JCP2022_014078,CXOFVDLJLONNDW-UHFFFAOYSA-N
+LT01671,Pilocarpine,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,pilocarpine,QCHFTSOMWOSFHM-WPRPVWTQSA-N,QCHFTSOMWOSFHM,JCP2022_072507,QCHFTSOMWOSFHM-UHFFFAOYSA-N
+LT01672,Pimozide,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,pimozide,YVUQSNJEYSNKRX-UHFFFAOYSA-N,YVUQSNJEYSNKRX,JCP2022_111174,YVUQSNJEYSNKRX-UHFFFAOYSA-N
+LT01673,Pindolol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,pindolol,JZQKKSLKJUAGIC-UHFFFAOYSA-N,JZQKKSLKJUAGIC,JCP2022_043189,JZQKKSLKJUAGIC-UHFFFAOYSA-N
+LT03550,Pirfenidone,8,Warnings & precautions,vmost-dili-concern,New,Most-DILI-Concern,pirfenidone,ISWRGOKTTBVCFA-UHFFFAOYSA-N,ISWRGOKTTBVCFA,JCP2022_037203,ISWRGOKTTBVCFA-UHFFFAOYSA-N
+LT02340,Plerixafor,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,plerixafor,YIQPUIGJQJDJOS-UHFFFAOYSA-N,YIQPUIGJQJDJOS,JCP2022_108695,YIQPUIGJQJDJOS-UHFFFAOYSA-N
+LT00995,Polyethylene glycol 3350,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,polyethylene glycol 3350,,,JCP2022_999999,
+LT01291,Polymyxin b sulfate,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,polymyxin b sulfate,,,JCP2022_999999,
+LT01688,Polythiazide,2,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,polythiazide,,,JCP2022_999999,
+LT02883,Pomalidomide,8,Warnings & precautions,vmost-dili-concern,New,Most-DILI-Concern,pomalidomide,UVSMNLNDYGZFPF-UHFFFAOYSA-N,UVSMNLNDYGZFPF,JCP2022_091903,UVSMNLNDYGZFPF-UHFFFAOYSA-N
+LT03740,Ponesimod,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,ponesimod,LPAUOXUZGSBGDU-ULCCENQXSA-N,LPAUOXUZGSBGDU,JCP2022_050833,LPAUOXUZGSBGDU-UHFFFAOYSA-N
+LT00972,Porfimer sodium,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,porfimer sodium,,,JCP2022_999999,
+LT01254,Posaconazole,8,Warnings & precautions,vmost-dili-concern,Revised,Most-DILI-Concern,posaconazole,RAGOYPUPXAKGKH-XAKZXMRKSA-N,RAGOYPUPXAKGKH,JCP2022_077040,RAGOYPUPXAKGKH-UHFFFAOYSA-N
+LT00673,Pralatrexate,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,pralatrexate,OGSBUKJUDHAQEA-WMCAAGNKSA-N,OGSBUKJUDHAQEA,JCP2022_063686,OGSBUKJUDHAQEA-UHFFFAOYSA-N
+LT03741,Pralsetinib,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,pralsetinib,GBLBJPZSROAGMF-SIYOEGHHSA-N,GBLBJPZSROAGMF,JCP2022_024363,GBLBJPZSROAGMF-UHFFFAOYSA-N
+LT00225,Praziquantel,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,praziquantel,FSVJFNAIGNNGKK-UHFFFAOYSA-N,FSVJFNAIGNNGKK,JCP2022_022720,FSVJFNAIGNNGKK-UHFFFAOYSA-N
+LT00612,Prednisolone,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,prednisolone,OIGNJSKKLXVSLS-VWUMJDOOSA-N,OIGNJSKKLXVSLS,JCP2022_063983,OIGNJSKKLXVSLS-UHFFFAOYSA-N
+LT00180,Prednisone,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,prednisone,XOFYZVNMUHMLCC-ZPOLXVRWSA-N,XOFYZVNMUHMLCC,JCP2022_104937,XOFYZVNMUHMLCC-UHFFFAOYSA-N
+LT03742,Pretomanid,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,pretomanid,ZLHZLMOSPGACSZ-NSHDSACASA-N,ZLHZLMOSPGACSZ,JCP2022_114075,ZLHZLMOSPGACSZ-UHFFFAOYSA-N
+LT00261,Primidone,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,primidone,DQMZLTXERSFNPB-UHFFFAOYSA-N,DQMZLTXERSFNPB,JCP2022_017597,DQMZLTXERSFNPB-UHFFFAOYSA-N
+LT01698,Probenecid,6,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,probenecid,DBABZHXKTCFAPX-UHFFFAOYSA-N,DBABZHXKTCFAPX,JCP2022_014767,DBABZHXKTCFAPX-UHFFFAOYSA-N
+LT00136,Propylthiouracil,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,propylthiouracil,KNAHARQHSZJURB-UHFFFAOYSA-N,KNAHARQHSZJURB,JCP2022_045678,KNAHARQHSZJURB-UHFFFAOYSA-N
+LT00728,Protamine sulfate,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,protamine sulfate,,,JCP2022_999999,
+LT00166,Pyrazinamide,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,pyrazinamide,IPEHBUMCGVEMRF-UHFFFAOYSA-N,IPEHBUMCGVEMRF,JCP2022_036506,IPEHBUMCGVEMRF-UHFFFAOYSA-N
+LT01716,Pyrimethamine,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,pyrimethamine,WKSAUQYGYAYLPV-UHFFFAOYSA-N,WKSAUQYGYAYLPV,JCP2022_099400,WKSAUQYGYAYLPV-UHFFFAOYSA-N
+LT03913,Radium ra-223 dichloride,0,No match,vno-dili-concern,New,No-DILI-Concern,radium ra-223 dichloride,,,JCP2022_999999,
+LT01217,Ramelteon,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,ramelteon,YLXDSYKOBKBWJQ-LBPRGKRZSA-N,YLXDSYKOBKBWJQ,JCP2022_109294,YLXDSYKOBKBWJQ-UHFFFAOYSA-N
+LT01726,Ramipril,7,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,ramipril,HDACQVRGBOVJII-JBDAPHQKSA-N,HDACQVRGBOVJII,JCP2022_029423,HDACQVRGBOVJII-UHFFFAOYSA-N
+LT01192,Ranolazine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,ranolazine,XKLMZUWKNUAPSZ-UHFFFAOYSA-N,XKLMZUWKNUAPSZ,JCP2022_104229,XKLMZUWKNUAPSZ-UHFFFAOYSA-N
+LT01363,Rasburicase,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,rasburicase,,,JCP2022_999999,
+LT00646,Regadenoson,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,regadenoson,LZPZPHGJDAGEJZ-AKAIJSEGSA-N,LZPZPHGJDAGEJZ,JCP2022_052742,LZPZPHGJDAGEJZ-UHFFFAOYSA-N
+LT02433,Regorafenib,8,Box warning,vmost-dili-concern,New,Most-DILI-Concern,regorafenib,FNHKPVJBJVTLMP-UHFFFAOYSA-N,FNHKPVJBJVTLMP,JCP2022_021751,FNHKPVJBJVTLMP-UHFFFAOYSA-N
+LT03743,Relugolix,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,relugolix,AOMXMOCNKJTRQP-UHFFFAOYSA-N,AOMXMOCNKJTRQP,JCP2022_002753,AOMXMOCNKJTRQP-UHFFFAOYSA-N
+LT01002,Repaglinide,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,repaglinide,FAEKWTJYAYMJKF-QHCPKHFHSA-N,FAEKWTJYAYMJKF,JCP2022_019333,FAEKWTJYAYMJKF-UHFFFAOYSA-N
+LT01729,Reserpine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,reserpine,QEVHRUUCFGRFIF-MDEJGZGSSA-N,QEVHRUUCFGRFIF,JCP2022_072961,QEVHRUUCFGRFIF-UHFFFAOYSA-N
+LT01351,Reteplase,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,reteplase,,,JCP2022_999999,
+LT01730,Ribavirin,7,Adverse reactions,vless-dili-concern,Revised,Less-DILI-Concern,ribavirin,IWUCXVSUMQZMFG-AFCXAGJDSA-N,IWUCXVSUMQZMFG,JCP2022_037879,IWUCXVSUMQZMFG-UHFFFAOYSA-N
+LT00139,Rifabutin,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,rifabutin,AZFBLLCNOQPJGJ-VXTBVIBXSA-N,AZFBLLCNOQPJGJ,JCP2022_004798,AZFBLLCNOQPJGJ-UHFFFAOYSA-N
+LT01128,Rifaximin,7,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,rifaximin,NZCRJKRKKOLAOJ-XRCRFVBUSA-N,NZCRJKRKKOLAOJ,JCP2022_062291,NZCRJKRKKOLAOJ-UHFFFAOYSA-N
+LT01415,Rilonacept,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,rilonacept,,,JCP2022_999999,
+LT01731,Riluzole,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,riluzole,FTALBRSUTCGOEG-UHFFFAOYSA-N,FTALBRSUTCGOEG,JCP2022_022756,FTALBRSUTCGOEG-UHFFFAOYSA-N
+LT02894,Riociguat,0,No match,vno-dili-concern,New,No-DILI-Concern,riociguat,WXXSNCNJFUAIDG-UHFFFAOYSA-N,WXXSNCNJFUAIDG,JCP2022_101929,WXXSNCNJFUAIDG-UHFFFAOYSA-N
+LT03747,Ripretinib,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,ripretinib,CEFJVGZHQAGLHS-UHFFFAOYSA-N,CEFJVGZHQAGLHS,JCP2022_010554,CEFJVGZHQAGLHS-UHFFFAOYSA-N
+LT01735,Risperidone,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,risperidone,RAPZEAPATHNIPO-UHFFFAOYSA-N,RAPZEAPATHNIPO,JCP2022_077110,RAPZEAPATHNIPO-UHFFFAOYSA-N
+LT01737,Ritonavir,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,ritonavir,NCDNCNXCDXHOMX-XGKFQTDJSA-N,NCDNCNXCDXHOMX,JCP2022_058043,NCDNCNXCDXHOMX-UHFFFAOYSA-N
+LT02390,Rivaroxaban,5,Adverse reactions,vless-dili-concern,New,Less-DILI-Concern,rivaroxaban,KGFYHTZWPPHNLQ-AWEZNQCLSA-N,KGFYHTZWPPHNLQ,JCP2022_044430,KGFYHTZWPPHNLQ-UHFFFAOYSA-N
+LT00619,Roflumilast,0,No match,vno-dili-concern,New,No-DILI-Concern,roflumilast,MNDBXUUTURYVHR-UHFFFAOYSA-N,MNDBXUUTURYVHR,JCP2022_055210,MNDBXUUTURYVHR-UHFFFAOYSA-N
+LT01417,Romiplostim,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,romiplostim,,,JCP2022_999999,
+LT00564,Rufinamide,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,rufinamide,POGQSBRIGCQNEG-UHFFFAOYSA-N,POGQSBRIGCQNEG,JCP2022_069935,POGQSBRIGCQNEG-UHFFFAOYSA-N
+LT00463,Sacrosidase,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,sacrosidase,,,JCP2022_999999,
+LT01684,Salsalate,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,salsalate,WVYADZUPLLSGPU-UHFFFAOYSA-N,WVYADZUPLLSGPU,JCP2022_101556,WVYADZUPLLSGPU-UHFFFAOYSA-N
+LT01321,Sargramostim,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,sargramostim,,,JCP2022_999999,
+LT01974,Scopolamine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,scopolamine,STECJAGHUSJQJN-USLFZFAMSA-N,STECJAGHUSJQJN,JCP2022_085467,STECJAGHUSJQJN-UHFFFAOYSA-N
+LT03143,Secnidazole,7,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,secnidazole,KPQZUUQMTUIKBP-UHFFFAOYSA-N,KPQZUUQMTUIKBP,JCP2022_046184,KPQZUUQMTUIKBP-UHFFFAOYSA-N
+LT00355,Secretin synthetic human,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,secretin synthetic human,,,JCP2022_999999,
+LT03755,Selexipag,0,No match,vno-dili-concern,New,No-DILI-Concern,selexipag,QXWZQTURMXZVHJ-UHFFFAOYSA-N,QXWZQTURMXZVHJ,JCP2022_076606,QXWZQTURMXZVHJ-UHFFFAOYSA-N
+LT03756,Selinexor,4,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,selinexor,DEVSOMFAQLZNKR-RJRFIUFISA-N,DEVSOMFAQLZNKR,JCP2022_015465,DEVSOMFAQLZNKR-UHFFFAOYSA-N
+LT03757,Selpercatinib,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,selpercatinib,XIIOFHFUYBLOLW-UHFFFAOYSA-N,XIIOFHFUYBLOLW,JCP2022_103853,XIIOFHFUYBLOLW-UHFFFAOYSA-N
+LT01039,Sevelamer hydrochloride,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,sevelamer hydrochloride,,,JCP2022_999999,
+LT00656,Silodosin,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,silodosin,PNCPYILNMDWPEY-QGZVFWFLSA-N,PNCPYILNMDWPEY,JCP2022_069715,PNCPYILNMDWPEY-UHFFFAOYSA-N
+LT02171,Simethicone-cellulose,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,simethicone-cellulose,,,JCP2022_999999,
+LT00142,Simvastatin,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,simvastatin,RYMZZMVNJRMUDD-HGQWONQESA-N,RYMZZMVNJRMUDD,JCP2022_081555,RYMZZMVNJRMUDD-UHFFFAOYSA-N
+LT03761,Siponimod,3,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,siponimod,KIHYPELVXPAIDH-HNSNBQBZSA-N,KIHYPELVXPAIDH,JCP2022_044790,KIHYPELVXPAIDH-UHFFFAOYSA-N
+LT00801,Sodium polystyrene sulfonate,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,sodium polystyrene sulfonate,,,JCP2022_999999,
+LT02901,Sofosbuvir,0,No match,vno-dili-concern,New,No-DILI-Concern,sofosbuvir,TTZHDVOVKQGIBA-IQWMDFIBSA-N,TTZHDVOVKQGIBA,JCP2022_086684,TTZHDVOVKQGIBA-UHFFFAOYSA-N
+LT00888,Somatropin,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,somatropin,,,JCP2022_999999,
+LT02010,Sorbitol,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,sorbitol,FBPFZTCFMRRESA-JGWLITMVSA-N,FBPFZTCFMRRESA,JCP2022_019589,FBPFZTCFMRRESA-UHFFFAOYSA-N
+LT00144,Stavudine,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,stavudine,XNKLLVCARDGLGL-JGVFFNPUSA-N,XNKLLVCARDGLGL,JCP2022_104754,XNKLLVCARDGLGL-UHFFFAOYSA-N
+LT02728,Stiripentol,0,No match,vno-dili-concern,New,No-DILI-Concern,stiripentol,IBLNKMRFIPWSOY-FNORWQNLSA-N,IBLNKMRFIPWSOY,JCP2022_034008,IBLNKMRFIPWSOY-UHFFFAOYSA-N
+LT00628,Streptozocin,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,streptozocin,ZSJLQEPLLKMAKR-GKHCUFPYSA-N,ZSJLQEPLLKMAKR,JCP2022_115383,ZSJLQEPLLKMAKR-UHFFFAOYSA-N
+LT01766,Succimer,2,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,succimer,ACTRVOBWPAIOHC-XIXRPRMCSA-N,ACTRVOBWPAIOHC,JCP2022_000541,ACTRVOBWPAIOHC-UHFFFAOYSA-N
+LT00358,Sucralfate,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,sucralfate,,,JCP2022_999999,
+LT01816,suloctidil,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,suloctidil,BFCDFTHTSVTWOG-PXNSSMCTSA-N,BFCDFTHTSVTWOG,JCP2022_005912,BFCDFTHTSVTWOG-UHFFFAOYSA-N
+LT00699,Sulfacarbamide,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,sulfacarbamide,WVAKABMNNSMCDK-UHFFFAOYSA-N,WVAKABMNNSMCDK,JCP2022_101401,WVAKABMNNSMCDK-UHFFFAOYSA-N
+LT00146,Sulfadiazine,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,sulfadiazine,SEEPANYCNGTZFQ-UHFFFAOYSA-N,SEEPANYCNGTZFQ,JCP2022_082620,SEEPANYCNGTZFQ-UHFFFAOYSA-N
+LT01933,Sulfamethizole,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,sulfamethizole,VACCAVUAMIDAGB-UHFFFAOYSA-N,VACCAVUAMIDAGB,JCP2022_092627,VACCAVUAMIDAGB-UHFFFAOYSA-N
+LT00147,Sulfasalazine,5,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,sulfasalazine,NCEXYHBECQHGNR-UHFFFAOYSA-N,NCEXYHBECQHGNR,JCP2022_058046,NCEXYHBECQHGNR-UHFFFAOYSA-N
+LT00632,Sulfathiazole,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,sulfathiazole,JNMRHUJNCSQMMB-UHFFFAOYSA-N,JNMRHUJNCSQMMB,JCP2022_040932,JNMRHUJNCSQMMB-UHFFFAOYSA-N
+LT00148,Sulindac,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,sulindac,MLKXDPUZXIRXEP-MFOYZWKCSA-N,MLKXDPUZXIRXEP,JCP2022_054903,MLKXDPUZXIRXEP-UHFFFAOYSA-N
+LT01129,Tadalafil,3,Adverse reactions,vless-dili-concern,Revised,Less-DILI-Concern,tadalafil,WOXKDUGGOYFFRN-IIBYNOLFSA-N,WOXKDUGGOYFFRN,JCP2022_100200,WOXKDUGGOYFFRN-UHFFFAOYSA-N
+LT02884,Tasimelteon,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,tasimelteon,PTOIAAWZLUQTIO-GXFFZTMASA-N,PTOIAAWZLUQTIO,JCP2022_070862,PTOIAAWZLUQTIO-UHFFFAOYSA-N
+LT00687,Tasosartan,8,Discontinued,vmost-dili-concern,Unchanged,Most-DILI-Concern,tasosartan,ADXGNEYLLLSOAR-UHFFFAOYSA-N,ADXGNEYLLLSOAR,JCP2022_000759,ADXGNEYLLLSOAR-UHFFFAOYSA-N
+LT02329,Technetium tc-99m exametazime kit,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,technetium tc-99m exametazime kit,,,JCP2022_999999,
+LT00577,Telbivudine,2,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,telbivudine,IQFYYKKMVGJFEH-CSMHCCOUSA-N,IQFYYKKMVGJFEH,JCP2022_036710,IQFYYKKMVGJFEH-UHFFFAOYSA-N
+LT01944,Telithromycin,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,telithromycin,LJVAJPDWBABPEJ-PNUFFHFMSA-N,LJVAJPDWBABPEJ,JCP2022_049894,LJVAJPDWBABPEJ-UHFFFAOYSA-N
+LT02063,Telmisartan,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,telmisartan,RMMXLENWKUUMAY-UHFFFAOYSA-N,RMMXLENWKUUMAY,JCP2022_079329,RMMXLENWKUUMAY-UHFFFAOYSA-N
+LT00153,Temozolomide,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,temozolomide,BPEGJWRSRHCHSN-UHFFFAOYSA-N,BPEGJWRSRHCHSN,JCP2022_007768,BPEGJWRSRHCHSN-UHFFFAOYSA-N
+LT01360,Tenecteplase,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,tenecteplase,,,JCP2022_999999,
+LT01786,Teniposide,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,teniposide,NRUKOCRGYNPUPR-QBPJDGROSA-N,NRUKOCRGYNPUPR,JCP2022_060944,NRUKOCRGYNPUPR-UHFFFAOYSA-N
+LT01239,Tetrabenazine,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,tetrabenazine,MKJIEFSOBYUXJB-UHFFFAOYSA-N,MKJIEFSOBYUXJB,JCP2022_054710,MKJIEFSOBYUXJB-UHFFFAOYSA-N
+LT00036,Tetracycline phosphate complex,2,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,tetracycline phosphate complex,,,JCP2022_999999,
+LT00450,Thalidomide,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,thalidomide,UEJJHQNACJXSKW-UHFFFAOYSA-N,UEJJHQNACJXSKW,JCP2022_088656,UEJJHQNACJXSKW-UHFFFAOYSA-N
+LT00635,Thiabendazole,7,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,thiabendazole,WJCNZQLZVWNLKY-UHFFFAOYSA-N,WJCNZQLZVWNLKY,JCP2022_099101,WJCNZQLZVWNLKY-UHFFFAOYSA-N
+LT00452,Thioguanine,2,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,thioguanine,WYWHKKSPHMUBEB-UHFFFAOYSA-N,WYWHKKSPHMUBEB,JCP2022_102083,WYWHKKSPHMUBEB-UHFFFAOYSA-N
+LT01804,Thiotepa,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,thiotepa,FOCVUCIESVLUNU-UHFFFAOYSA-N,FOCVUCIESVLUNU,JCP2022_021886,FOCVUCIESVLUNU-UHFFFAOYSA-N
+LT01805,Thiothixene,2,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,thiothixene,GFBKORZTTCHDGY-UWVJOHFNSA-N,GFBKORZTTCHDGY,JCP2022_025061,GFBKORZTTCHDGY-UHFFFAOYSA-N
+LT00751,Thyrotropin alfa,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,thyrotropin alfa,,,JCP2022_999999,
+LT02413,Ticagrelor,0,No match,vno-dili-concern,New,No-DILI-Concern,ticagrelor,OEKWJQXRCDYSHL-FNOIDJSQSA-N,OEKWJQXRCDYSHL,JCP2022_063279,OEKWJQXRCDYSHL-UHFFFAOYSA-N
+LT00691,Tilbroquinol,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,tilbroquinol,JMOVFFLYGIQXMM-UHFFFAOYSA-N,JMOVFFLYGIQXMM,JCP2022_040761,JMOVFFLYGIQXMM-UHFFFAOYSA-N
+LT00637,Tinidazole,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,tinidazole,HJLSLZFTEKNLFI-UHFFFAOYSA-N,HJLSLZFTEKNLFI,JCP2022_030599,HJLSLZFTEKNLFI-UHFFFAOYSA-N
+LT00973,Tinzaparin sodium,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,tinzaparin sodium,,,JCP2022_999999,
+LT01818,Tiopronin,3,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,tiopronin,YTGJWQPHMWSCST-UHFFFAOYSA-N,YTGJWQPHMWSCST,JCP2022_110707,YTGJWQPHMWSCST-UHFFFAOYSA-N
+LT00266,Tolazamide,2,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,tolazamide,OUDSBRTVNLOZBN-UHFFFAOYSA-N,OUDSBRTVNLOZBN,JCP2022_066147,OUDSBRTVNLOZBN-UHFFFAOYSA-N
+LT00453,Tolbutamide,2,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,tolbutamide,JLRGJRBPOGGCBT-UHFFFAOYSA-N,JLRGJRBPOGGCBT,JCP2022_040599,JLRGJRBPOGGCBT-UHFFFAOYSA-N
+LT00156,Tolcapone,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,tolcapone,MIQPIUSUKVNLNT-UHFFFAOYSA-N,MIQPIUSUKVNLNT,JCP2022_054422,MIQPIUSUKVNLNT-UHFFFAOYSA-N
+LT00661,Tolvaptan,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,tolvaptan,GYHCTFXIZSNGJT-UHFFFAOYSA-N,GYHCTFXIZSNGJT,JCP2022_028524,GYHCTFXIZSNGJT-UHFFFAOYSA-N
+LT00455,Topiramate,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,topiramate,KJADKKWYZYXHBB-XBWDGYHZSA-N,KJADKKWYZYXHBB,JCP2022_044939,KJADKKWYZYXHBB-UHFFFAOYSA-N
+LT00639,Torsemide,2,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,torsemide,NGBFQHCMQULJNZ-UHFFFAOYSA-N,NGBFQHCMQULJNZ,JCP2022_058745,NGBFQHCMQULJNZ-UHFFFAOYSA-N
+LT01828,Trandolapril,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,trandolapril,VXFJYXUZANRPDJ-WTNASJBWSA-N,VXFJYXUZANRPDJ,JCP2022_096904,VXFJYXUZANRPDJ-UHFFFAOYSA-N
+LT00923,Tranexamic acid,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,tranexamic acid,GYDJEQRTZSCIOI-UHFFFAOYSA-N,GYDJEQRTZSCIOI,JCP2022_028488,GYDJEQRTZSCIOI-UHFFFAOYSA-N
+LT01352,Trastuzumab,0,No match,vless-dili-concern,Unchanged,Less-DILI-Concern,trastuzumab,,,JCP2022_999999,
+LT00338,Tretinoin,3,Warnings & precautions,vless-dili-concern,Revised,Less-DILI-Concern,tretinoin,SHGAZHPCJJPHSC-YCNIQYBTSA-N,SHGAZHPCJJPHSC,JCP2022_083214,SHGAZHPCJJPHSC-UHFFFAOYSA-N
+LT01833,Triamterene,5,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,triamterene,FNYLWPVRPXGIIP-UHFFFAOYSA-N,FNYLWPVRPXGIIP,JCP2022_021857,FNYLWPVRPXGIIP-UHFFFAOYSA-N
+LT03076,Triclabendazole,5,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,triclabendazole,NQPDXQQQCQDHHW-UHFFFAOYSA-N,NQPDXQQQCQDHHW,JCP2022_060725,NQPDXQQQCQDHHW-UHFFFAOYSA-N
+LT01840,Trimethadione,5,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,trimethadione,IRYJRGCIQBGHIV-UHFFFAOYSA-N,IRYJRGCIQBGHIV,JCP2022_037026,IRYJRGCIQBGHIV-UHFFFAOYSA-N
+LT01842,Trimethoprim,4,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,trimethoprim,IEDVJHCEMCRBQM-UHFFFAOYSA-N,IEDVJHCEMCRBQM,JCP2022_034490,IEDVJHCEMCRBQM-UHFFFAOYSA-N
+LT00213,Tromethamine,6,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,tromethamine,LENZDBCJOHFCAS-UHFFFAOYSA-N,LENZDBCJOHFCAS,JCP2022_048928,LENZDBCJOHFCAS-UHFFFAOYSA-N
+LT03779,Tucatinib,4,Warnings & precautions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,tucatinib,SDEAXTCZPQIFQM-UHFFFAOYSA-N,SDEAXTCZPQIFQM,JCP2022_082424,SDEAXTCZPQIFQM-UHFFFAOYSA-N
+LT02356,Tyramine,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,tyramine,DZGWFCGJZKJUFP-UHFFFAOYSA-N,DZGWFCGJZKJUFP,JCP2022_019155,DZGWFCGJZKJUFP-UHFFFAOYSA-N
+LT03784,Uridine triacetate,0,No match,vno-dili-concern,New,No-DILI-Concern,uridine triacetate,AUFUWRKPQLGTGF-FMKGYKFTSA-N,AUFUWRKPQLGTGF,JCP2022_003901,AUFUWRKPQLGTGF-UHFFFAOYSA-N
+LT01229,Urokinase,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,urokinase,,,JCP2022_999999,
+LT01855,Ursodiol,0,Warnings & precautions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,ursodiol,RUDATBOHQWOJDD-UZVSRGJWSA-N,RUDATBOHQWOJDD,JCP2022_080754,RUDATBOHQWOJDD-UHFFFAOYSA-N
+LT01416,Ustekinumab,0,No match,vless-dili-concern,Revised,Less-DILI-Concern,ustekinumab,,,JCP2022_999999,
+LT01856,Valaciclovir,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,valaciclovir,HDOVUKNUBWVHOX-QMMMGPOBSA-N,HDOVUKNUBWVHOX,JCP2022_029529,HDOVUKNUBWVHOX-UHFFFAOYSA-N
+LT01971,Valdecoxib,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,valdecoxib,LNPDTQAFDNKSHK-UHFFFAOYSA-N,LNPDTQAFDNKSHK,JCP2022_050582,LNPDTQAFDNKSHK-UHFFFAOYSA-N
+LT00160,Valproic acid,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,valproic acid,NIJJYAXOARWZEE-UHFFFAOYSA-N,NIJJYAXOARWZEE,JCP2022_059194,NIJJYAXOARWZEE-UHFFFAOYSA-N
+LT01857,Valsartan,3,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,valsartan,ACWBQPMHZXGDFX-QFIPXVFZSA-N,ACWBQPMHZXGDFX,JCP2022_000561,ACWBQPMHZXGDFX-UHFFFAOYSA-N
+LT02389,Vandetanib,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,vandetanib,UHTHHESEBZOYNR-UHFFFAOYSA-N,UHTHHESEBZOYNR,JCP2022_089318,UHTHHESEBZOYNR-UHFFFAOYSA-N
+LT02435,Vemurafenib,3,Warnings & precautions,vless-dili-concern,New,Less-DILI-Concern,vemurafenib,GPXBXXGIAQBQNI-UHFFFAOYSA-N,GPXBXXGIAQBQNI,JCP2022_027025,GPXBXXGIAQBQNI-UHFFFAOYSA-N
+LT03786,Venetoclax,3,Adverse reactions,vless-dili-concern,New,Less-DILI-Concern,venetoclax,LQBVNQSMGBZMKD-UHFFFAOYSA-N,LQBVNQSMGBZMKD,JCP2022_051020,LQBVNQSMGBZMKD-UHFFFAOYSA-N
+LT01075,Verteporfin,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,verteporfin,,,JCP2022_999999,
+LT00969,Vigabatrin,2,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,vigabatrin,PJDFLNIOAUIZSL-UHFFFAOYSA-N,PJDFLNIOAUIZSL,JCP2022_068950,PJDFLNIOAUIZSL-UHFFFAOYSA-N
+LT03789,Viltolarsen,0,No match,vno-dili-concern,New,No-DILI-Concern,viltolarsen,,,JCP2022_999999,
+LT02410,Vismodegib,3,Adverse reactions,ambiguous-dili-concern,New,Ambiguous-DILI-Concern,vismodegib,BPQMGSKTAYIVFO-UHFFFAOYSA-N,BPQMGSKTAYIVFO,JCP2022_007866,BPQMGSKTAYIVFO-UHFFFAOYSA-N
+LT00162,Vitamin A palmitate,3,Warnings & precautions,vless-dili-concern,Unchanged,Less-DILI-Concern,vitamin a palmitate,VYGQUTWHTHXGQB-FFHKNEKCSA-N,VYGQUTWHTHXGQB,JCP2022_097096,VYGQUTWHTHXGQB-UHFFFAOYSA-N
+LT01516,Vitamin E,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,vitamin e,GVJHHUAWPYXKBD-IEOSBIPESA-N,GVJHHUAWPYXKBD,JCP2022_028032,GVJHHUAWPYXKBD-UHFFFAOYSA-N
+LT01097,Voriconazole,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,voriconazole,BCEHBSKCWLPMDN-MGPLVRAMSA-N,BCEHBSKCWLPMDN,JCP2022_005362,BCEHBSKCWLPMDN-UHFFFAOYSA-N
+LT00462,Vorinostat,0,No match,vno-dili-concern,Unchanged,No-DILI-Concern,vorinostat,WAEXFXRVDQXREF-UHFFFAOYSA-N,WAEXFXRVDQXREF,JCP2022_097466,WAEXFXRVDQXREF-UHFFFAOYSA-N
+LT03792,Voxelotor,0,No match,vno-dili-concern,New,No-DILI-Concern,voxelotor,FWCVZAQENIZVMY-UHFFFAOYSA-N,FWCVZAQENIZVMY,JCP2022_023341,FWCVZAQENIZVMY-UHFFFAOYSA-N
+LT01869,Zafirlukast,8,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,zafirlukast,YEEZWCHGZNKEEK-UHFFFAOYSA-N,YEEZWCHGZNKEEK,JCP2022_107895,YEEZWCHGZNKEEK-UHFFFAOYSA-N
+LT03600,Zanubrutinib,4,Adverse reactions,vmost-dili-concern,New,Most-DILI-Concern,zanubrutinib,RNOAOAWBMHREKO-QFIPXVFZSA-N,RNOAOAWBMHREKO,JCP2022_079538,RNOAOAWBMHREKO-UHFFFAOYSA-N
+LT00163,Zidovudine,8,Box warning,vmost-dili-concern,Unchanged,Most-DILI-Concern,zidovudine,HBOMLICNUCNMMY-XLPZGREQSA-N,HBOMLICNUCNMMY,JCP2022_029134,HBOMLICNUCNMMY-UHFFFAOYSA-N
+LT00649,Zileuton,5,Warnings & precautions,vmost-dili-concern,Unchanged,Most-DILI-Concern,zileuton,MWLSOWXNZPKENC-UHFFFAOYSA-N,MWLSOWXNZPKENC,JCP2022_056985,MWLSOWXNZPKENC-UHFFFAOYSA-N
+LT01874,Zimelidine,8,Withdrawn,vmost-dili-concern,Unchanged,Most-DILI-Concern,zimelidine,OYPPVKRFBIWMSX-SXGWCWSVSA-N,OYPPVKRFBIWMSX,JCP2022_066972,OYPPVKRFBIWMSX-UHFFFAOYSA-N
+LT01010,Zolmitriptan,3,Adverse reactions,ambiguous-dili-concern,Unchanged,Ambiguous-DILI-Concern,zolmitriptan,ULSDMUVEXKOYBU-ZDUSSCGKSA-N,ULSDMUVEXKOYBU,JCP2022_090016,ULSDMUVEXKOYBU-UHFFFAOYSA-N
+LT00165,Zonisamide,2,Adverse reactions,vless-dili-concern,Unchanged,Less-DILI-Concern,zonisamide,UBQNRHZMVUUOMG-UHFFFAOYSA-N,UBQNRHZMVUUOMG,JCP2022_088153,UBQNRHZMVUUOMG-UHFFFAOYSA-N
